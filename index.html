@@ -1,0 +1,3448 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คู่มือกฎหมายเงินกู้ฉบับประชาชน</title>
+  <meta name="description" content="คลังความรู้กฎหมายเงินกู้ไทย ระบบค้นหาบทความ ตัวอย่างเอกสารสัญญา เช็กลิสต์ก่อนเซ็นสัญญา และคำถามที่พบบ่อย ใช้งานง่ายทั้งมือถือ แท็ปเล็ต และคอมพิวเตอร์" />
+  <!-- Google Font: Kanit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- PDF.js for pixel-accurate A4 fit-to-width rendering on iOS/Android mobile browsers -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --cream: #FBF7F0;
+      --cream-dark: #F3EBDC;
+      --emerald-deep: #14532D;
+      --emerald-mid: #166534;
+      --teal: #0D9488;
+      --teal-soft: #ECFDF5;
+      --amber: #D97706;
+      --amber-soft: #FEF3C7;
+      --coral: #C2410C;
+      --ink: #1C1917;
+      --muted: #57534E;
+      --border: #E5DAC6;
+      --content-scale: 1;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    section[id] {
+      scroll-margin-top: 76px;
+    }
+
+    /* Smart auto-hide sticky header (Atlas Navi inspired) */
+    header {
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, background-color 0.25s ease;
+    }
+    header.is-hidden {
+      transform: translateY(-102%);
+    }
+
+    /* Hero staggered entrance choreography */
+    @keyframes heroFadeSlide {
+      0% { opacity: 0; transform: translateY(18px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-anim {
+      opacity: 0;
+      animation: heroFadeSlide 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .hero-delay-1 { animation-delay: 0.05s; }
+    .hero-delay-2 { animation-delay: 0.14s; }
+    .hero-delay-3 { animation-delay: 0.22s; }
+    .hero-delay-4 { animation-delay: 0.30s; }
+    .hero-delay-5 { animation-delay: 0.38s; }
+    .hero-delay-6 { animation-delay: 0.46s; }
+
+    /* Seamless transparent Law-in-Numbers band connected to the flowing backdrop below */
+    .kpi-band {
+      background: transparent !important;
+      position: relative;
+    }
+    .kpi-band::before {
+      display: none !important;
+    }
+    .kpi-underline {
+      height: 3px;
+      width: 100%;
+      background: rgba(20, 83, 45, 0.14);
+      border-radius: 9999px;
+      overflow: hidden;
+      position: relative;
+    }
+    html.dark .kpi-underline {
+      background: rgba(255, 255, 255, 0.18);
+    }
+    html.dark #lawNumbers .text-\[\#14532D\] {
+      color: #D7F2DF !important;
+    }
+    html.dark #lawNumbers .text-\[\#B45309\] {
+      color: #FCD34D !important;
+    }
+    .kpi-underline > span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #5EEAD4 0%, #F59E0B 100%);
+      border-radius: 9999px;
+      transition: width 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .kpi-band.is-visible .kpi-underline > span {
+      width: 46%;
+    }
+
+    /* Signature Atlas Navi Split CTA button (Read Full | ->) — translucent glass slightly darker than main card */
+    .split-cta {
+      display: inline-flex;
+      align-items: stretch;
+      border-radius: 9999px;
+      border: 1px solid rgba(20, 83, 45, 0.30);
+      overflow: hidden;
+      font-size: 0.85rem;
+      font-weight: 700;
+      background: rgba(20, 83, 45, 0.16);
+      backdrop-filter: blur(2px) saturate(165%);
+      -webkit-backdrop-filter: blur(2px) saturate(165%);
+      color: #0F3D21;
+      box-shadow:
+        inset 0 2px 5px rgba(15, 45, 28, 0.18),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.55);
+      transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.2s ease, border-color 0.25s ease;
+    }
+    .split-cta-label {
+      padding: 4px 12px;
+      background: transparent;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+    .split-cta-arrow {
+      padding: 4px 10px;
+      border-left: 1px solid rgba(20, 83, 45, 0.28);
+      background: rgba(20, 83, 45, 0.10);
+      color: #0F3D21;
+      display: inline-flex;
+      align-items: center;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+    }
+    article:hover .split-cta {
+      border-color: rgba(20, 83, 45, 0.48);
+    }
+    article:hover .split-cta-label {
+      background: rgba(20, 83, 45, 0.42);
+      color: #FFFFFF;
+    }
+    article:hover .split-cta-arrow {
+      background: rgba(20, 83, 45, 0.22);
+    }
+    article:hover .split-cta-arrow > span {
+      transform: translateX(2px);
+    }
+    .split-cta-arrow > span {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+    html.dark .split-cta {
+      border-color: rgba(94, 234, 212, 0.36);
+      background: rgba(0, 0, 0, 0.36);
+      color: #CCFBF1;
+      box-shadow:
+        inset 0 2px 6px rgba(0, 0, 0, 0.48),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.14);
+    }
+    html.dark .split-cta-arrow {
+      border-left-color: rgba(94, 234, 212, 0.30);
+      background: rgba(0, 0, 0, 0.24);
+      color: #99F6E4;
+    }
+    html.dark article:hover .split-cta-label {
+      background: rgba(13, 148, 136, 0.42);
+      color: #FFFFFF;
+    }
+    html.dark article:hover .split-cta-arrow {
+      background: rgba(13, 148, 136, 0.20);
+    }
+
+    /* Staggered card reveal */
+    .stagger-item {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .stagger-item.is-visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-anim,
+      .stagger-item {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+      header.is-hidden {
+        transform: none !important;
+      }
+    }
+
+    /* Subtle scroll progress bar at top of sticky navbar */
+    #scrollProgressBar {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 2.5px;
+      width: 0%;
+      background: linear-gradient(90deg, #14532D 0%, #0D9488 55%, #F59E0B 100%);
+      transition: width 0.08s linear;
+      pointer-events: none;
+    }
+
+    /* Scrolled header elevation */
+    header.is-scrolled {
+      box-shadow: 0 8px 24px -14px rgba(20, 83, 45, 0.22);
+    }
+
+    /* Clean subtle scroll-reveal animation (no permanent backdrop-root trap so frosted glass blurs cleanly) */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none;
+      will-change: auto;
+    }
+
+    /* Gentle pulse when navigating via top menu button */
+    @keyframes menuJumpPulse {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.012); }
+      100% { transform: scale(1); }
+    }
+    .menu-jump-active {
+      animation: menuJumpPulse 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Back-to-top floating button */
+    #backToTopBtn {
+      opacity: 0;
+      transform: translateY(14px) scale(0.92);
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.28s ease, background-color 0.2s ease;
+    }
+    #backToTopBtn.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .menu-jump-active {
+        animation: none !important;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      font-family: "Kanit", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      color: var(--ink);
+      background-color: var(--cream);
+      background-image:
+        radial-gradient(circle at 8% 12%, rgba(13, 148, 136, 0.12) 0%, transparent 32%),
+        radial-gradient(circle at 92% 18%, rgba(245, 158, 11, 0.14) 0%, transparent 34%),
+        radial-gradient(circle at 82% 78%, rgba(20, 83, 45, 0.09) 0%, transparent 36%),
+        radial-gradient(circle at 12% 85%, rgba(234, 88, 12, 0.08) 0%, transparent 30%),
+        linear-gradient(180deg, #FBF7F0 0%, #F7EFE1 50%, #FBF7F0 100%);
+      background-attachment: fixed;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    /* Scale only main content smoothly so header controls never overflow */
+    main, footer, #articleModal .modal-panel {
+      zoom: var(--content-scale);
+    }
+
+    /* Fixed compact header controls regardless of content font scale */
+    .header-controls {
+      font-size: 13px !important;
+      line-height: 1 !important;
+      flex-shrink: 0;
+    }
+    .header-controls button {
+      font-size: 13px !important;
+      line-height: 1 !important;
+      white-space: nowrap;
+    }
+
+    /* Dark Mode Overrides */
+    html.dark {
+      --cream: #111814;
+      --cream-dark: #18231D;
+      --ink: #F2EFE9;
+      --muted: #B6C2B9;
+      --border: #2C3D34;
+    }
+    html.dark body {
+      color: #F2EFE9;
+      background-color: #111814;
+      background-image:
+        radial-gradient(circle at 8% 12%, rgba(13, 148, 136, 0.16) 0%, transparent 32%),
+        radial-gradient(circle at 92% 18%, rgba(217, 119, 6, 0.12) 0%, transparent 34%),
+        linear-gradient(180deg, #111814 0%, #15201A 50%, #111814 100%);
+    }
+    html.dark header {
+      background-color: rgba(17, 24, 20, 0.94) !important;
+      border-color: #2C3D34 !important;
+    }
+    html.dark #mobileMenu {
+      background-color: #16201A !important;
+      border-color: #2C3D34 !important;
+    }
+    html.dark .hero-surface {
+      background-color: #131E18 !important;
+      border-color: #2C3D34 !important;
+    }
+    html.dark .hero-scrim {
+      background: linear-gradient(135deg, rgba(17, 24, 20, 0.88) 0%, rgba(19, 34, 26, 0.82) 50%, rgba(36, 30, 18, 0.80) 100%) !important;
+    }
+    html.dark .knowledge-scrim {
+      background: linear-gradient(180deg, rgba(17, 24, 20, 0.84) 0%, rgba(17, 24, 20, 0.68) 50%, rgba(17, 24, 20, 0.88) 100%) !important;
+    }
+    html.dark .section-banner-overlay {
+      background: linear-gradient(90deg, rgba(20, 32, 26, 0.92) 0%, rgba(22, 36, 29, 0.84) 60%, rgba(38, 32, 20, 0.84) 100%) !important;
+    }
+    html.dark .warm-card,
+    html.dark .logo-tile,
+    html.dark footer {
+      background: rgba(24, 34, 28, 0.94) !important;
+      border-color: #2C3D34 !important;
+    }
+    html.dark .hero-surface h1,
+    html.dark main h2,
+    html.dark main h3,
+    html.dark header .text-\[\#14532D\],
+    html.dark footer .text-\[\#14532D\] {
+      color: #D7F2DF !important;
+    }
+    html.dark .text-\[\#292524\],
+    html.dark .text-\[\#44403C\],
+    html.dark .text-\[\#57534E\],
+    html.dark .text-\[\#78716C\],
+    html.dark .text-\[\#1C1917\] {
+      color: #D5DDD7 !important;
+    }
+    html.dark .bg-white,
+    html.dark .bg-white\/90,
+    html.dark .bg-white\/85,
+    html.dark .bg-white\/95 {
+      background-color: #1A261F !important;
+      border-color: #2E4036 !important;
+    }
+    html.dark .bg-\[\#FBF7F0\] {
+      background-color: #16201A !important;
+    }
+    html.dark .bg-\[\#ECFDF5\] {
+      background-color: #16332A !important;
+      color: #A7F3D0 !important;
+    }
+    html.dark .bg-\[\#FEF3C7\] {
+      background-color: #362A14 !important;
+      color: #FDE68A !important;
+    }
+    html.dark .text-\[\#0F766E\] {
+      color: #5EEAD4 !important;
+    }
+    html.dark .text-\[\#92400E\],
+    html.dark .text-\[\#78350F\] {
+      color: #FCD34D !important;
+    }
+    html.dark #globalSearch {
+      color: #F2EFE9 !important;
+    }
+    html.dark #globalSearch::placeholder {
+      color: #9CAFA3 !important;
+    }
+    html.dark .author-credit {
+      background-color: rgba(20, 30, 24, 0.85) !important;
+      border-color: #2E4036 !important;
+      color: #E2EAE4 !important;
+    }
+    html.dark .contract-paper {
+      background-color: #1E2922 !important;
+      border-color: #32463A !important;
+    }
+    html.dark .modal-panel {
+      background-color: #17221C !important;
+      border-color: #2E4036 !important;
+    }
+    html.dark .header-pill {
+      background-color: #1B2820 !important;
+      border-color: #31453A !important;
+      color: #E2EAE4 !important;
+    }
+    html.dark .header-pill button {
+      color: #C7D4CC !important;
+    }
+    html.dark .header-pill button.active-ctl {
+      background-color: #0D9488 !important;
+      color: #FFFFFF !important;
+    }
+
+    h1, h2, h3, h4 {
+      line-height: 1.48 !important;
+      letter-spacing: 0;
+    }
+
+    /* Lighter, cleaner Kanit heading weights (instead of heavy 700/800) */
+    h1, h2 {
+      font-weight: 600 !important;
+    }
+    h3, h4,
+    header .font-bold,
+    #faqList button span:first-child {
+      font-weight: 500 !important;
+    }
+
+    /* Lighter text weight for category tabs, contract tabs, and Hero CTA buttons */
+    #categoryBar .text-btn-clean,
+    #contractTabs .text-btn-clean,
+    a[href="#contracts"].bg-\[\#14532D\],
+    a[href="#checklist"].bg-\[\#F59E0B\] {
+      font-weight: 400 !important;
+    }
+
+    /* Clean flat text with no shadows */
+    h1, h2, h3, h4, header .font-bold,
+    p, label, span, a, button, .nav-link, .quick-chip, .tab-pill {
+      text-shadow: none !important;
+    }
+
+    .leading-tight,
+    .leading-snug {
+      line-height: 1.55 !important;
+    }
+
+    .font-sarabun {
+      font-family: "Kanit", sans-serif;
+    }
+
+    .hero-surface {
+      position: relative;
+      overflow: hidden;
+      background-color: #EBF5EF;
+    }
+
+    .hero-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.42;
+      filter: saturate(1.12);
+      transform: translate3d(0, 0, 0) scale(1.14);
+      will-change: transform;
+      pointer-events: none;
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(251, 247, 240, 0.84) 0%, rgba(236, 253, 245, 0.74) 45%, rgba(254, 243, 199, 0.72) 100%);
+      pointer-events: none;
+    }
+
+    /* Make colorful Hero illustration clearly visible on portrait mobile phones (iOS/Android) */
+    @media (max-width: 767px) {
+      body {
+        background-attachment: scroll !important;
+      }
+      .hero-bg-img {
+        opacity: 0.78 !important;
+        object-fit: contain !important;
+        object-position: center bottom !important;
+        transform: translate3d(0, 0, 0) scale(1.06) !important;
+        top: auto !important;
+        height: 58% !important;
+        min-height: 290px;
+      }
+      .hero-surface::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url("./assets/hero-law-bg.jpg");
+        background-size: cover;
+        background-position: 12% center;
+        opacity: 0.34;
+        filter: blur(1px) saturate(1.18);
+        pointer-events: none;
+        z-index: 0;
+      }
+      .hero-scrim {
+        background: linear-gradient(
+          180deg,
+          rgba(251, 247, 240, 0.82) 0%,
+          rgba(236, 253, 245, 0.56) 52%,
+          rgba(254, 243, 199, 0.34) 100%
+        ) !important;
+      }
+      html.dark .hero-scrim {
+        background: linear-gradient(
+          180deg,
+          rgba(17, 24, 20, 0.84) 0%,
+          rgba(19, 34, 26, 0.64) 55%,
+          rgba(32, 28, 18, 0.56) 100%
+        ) !important;
+      }
+    }
+
+    .knowledge-section {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .knowledge-bg-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.28;
+      transform: translate3d(0, 0, 0) scale(1.14);
+      will-change: transform;
+      pointer-events: none;
+    }
+
+    .knowledge-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(251, 247, 240, 0.72) 0%, rgba(251, 247, 240, 0.35) 50%, rgba(251, 247, 240, 0.78) 100%);
+      pointer-events: none;
+    }
+
+    .section-banner {
+      position: relative;
+      overflow: hidden;
+      border-width: 1.5px !important;
+      border-color: rgba(20, 83, 45, 0.22) !important;
+      box-shadow:
+        0 18px 36px -12px rgba(20, 83, 45, 0.30),
+        0 8px 16px -6px rgba(28, 25, 23, 0.16),
+        inset 0 2px 0 rgba(255, 255, 255, 0.90),
+        inset 0 -2px 0 rgba(20, 83, 45, 0.08) !important;
+    }
+
+    html.dark .section-banner {
+      border-color: rgba(94, 234, 212, 0.24) !important;
+      box-shadow:
+        0 20px 40px -12px rgba(0, 0, 0, 0.65),
+        0 8px 18px -6px rgba(13, 148, 136, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+    }
+
+    .section-banner img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+      opacity: 0.58;
+      transform: translate3d(0, 0, 0) scale(1.14);
+      will-change: transform;
+      pointer-events: none;
+    }
+
+    .section-banner-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(236, 253, 245, 0.94) 0%, rgba(251, 247, 240, 0.72) 52%, rgba(254, 243, 199, 0.24) 100%);
+      pointer-events: none;
+    }
+
+    .section-banner-overlay-amber {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(254, 243, 199, 0.94) 0%, rgba(251, 247, 240, 0.72) 52%, rgba(236, 253, 245, 0.24) 100%);
+      pointer-events: none;
+    }
+
+    html.dark .section-banner-overlay-amber {
+      background: linear-gradient(90deg, rgba(38, 30, 16, 0.92) 0%, rgba(22, 34, 28, 0.82) 56%, rgba(20, 42, 34, 0.68) 100%) !important;
+    }
+
+    .warm-card {
+      position: relative;
+      background-color: rgba(255, 255, 255, 0.94);
+      background-image:
+        radial-gradient(circle at 98% 4%, rgba(13, 148, 136, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 2% 96%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+        radial-gradient(rgba(20, 83, 45, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 16px 16px;
+      border: 1px solid var(--border);
+      box-shadow: 0 6px 24px -10px rgba(20, 83, 45, 0.10);
+      backdrop-filter: blur(4px);
+    }
+
+    /* Decorative pattern for other white boxes (progress card, author badge, agency tiles, modal) */
+    .logo-tile,
+    .author-credit,
+    #articleModal .modal-panel,
+    #checklist .bg-white\/95 {
+      background-image:
+        radial-gradient(circle at 95% 6%, rgba(13, 148, 136, 0.09) 0%, transparent 42%),
+        radial-gradient(circle at 5% 95%, rgba(245, 158, 11, 0.09) 0%, transparent 42%),
+        radial-gradient(rgba(20, 83, 45, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 16px 16px;
+    }
+
+    .author-credit {
+      background-color: #FFFFFF !important;
+      background-image:
+        linear-gradient(145deg, #FFFFFF 0%, #ECFDF5 58%, #FEF3C7 100%),
+        radial-gradient(rgba(20, 83, 45, 0.05) 1px, transparent 1px) !important;
+      background-size: 100% 100%, 12px 12px !important;
+      border: 1.5px solid #14532D !important;
+      border-right: 4px solid #0D9488 !important;
+      box-shadow:
+        0 18px 34px -10px rgba(20, 83, 45, 0.34),
+        0 8px 16px -6px rgba(28, 25, 23, 0.22),
+        inset 0 2px 0 rgba(255, 255, 255, 0.96),
+        inset 0 -2px 0 rgba(20, 83, 45, 0.10) !important;
+    }
+
+    html.dark .author-credit {
+      background-color: #16261E !important;
+      background-image:
+        linear-gradient(145deg, #1A2F24 0%, #153129 60%, #2C2615 100%),
+        radial-gradient(rgba(94, 234, 212, 0.08) 1px, transparent 1px) !important;
+      background-size: 100% 100%, 12px 12px !important;
+      border: 1.5px solid #2DD4BF !important;
+      border-right: 4px solid #F59E0B !important;
+      box-shadow:
+        0 20px 38px -10px rgba(0, 0, 0, 0.72),
+        0 8px 18px -6px rgba(13, 148, 136, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    }
+
+    .logo-tile {
+      position: relative;
+      overflow: hidden;
+    }
+    .logo-tile::after {
+      content: "";
+      position: absolute;
+      right: -24px;
+      bottom: -24px;
+      width: 88px;
+      height: 88px;
+      border-radius: 9999px;
+      border: 12px solid rgba(13, 148, 136, 0.07);
+      pointer-events: none;
+    }
+
+    html.dark .warm-card,
+    html.dark .logo-tile,
+    html.dark .author-credit,
+    html.dark #articleModal .modal-panel,
+    html.dark #checklist .bg-white\/95 {
+      background-image:
+        radial-gradient(circle at 95% 6%, rgba(45, 212, 191, 0.10) 0%, transparent 44%),
+        radial-gradient(circle at 5% 95%, rgba(251, 191, 36, 0.06) 0%, transparent 44%),
+        radial-gradient(rgba(215, 242, 223, 0.055) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 16px 16px;
+    }
+    html.dark .logo-tile::after {
+      border-color: rgba(94, 234, 212, 0.08);
+    }
+
+    /* Raised / embossed 3D shadow elevation for all card boxes */
+    .warm-card,
+    .logo-tile,
+    .section-banner,
+    #contractPaper,
+    .author-credit,
+    #articleModal .modal-panel,
+    #checklist .bg-white\/95 {
+      box-shadow:
+        0 14px 32px -12px rgba(20, 83, 45, 0.22),
+        0 5px 12px -4px rgba(28, 25, 23, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.92),
+        inset 0 -1px 0 rgba(20, 83, 45, 0.06);
+    }
+
+    .warm-card-hover:hover,
+    .logo-tile:hover {
+      transform: translateY(-4px);
+      border-color: rgba(13, 148, 136, 0.50);
+      box-shadow:
+        0 22px 42px -14px rgba(20, 83, 45, 0.28),
+        0 8px 18px -6px rgba(28, 25, 23, 0.14),
+        inset 0 1px 0 rgba(255, 255, 255, 0.98);
+    }
+
+    html.dark .warm-card,
+    html.dark .logo-tile,
+    html.dark .section-banner,
+    html.dark #contractPaper,
+    html.dark .author-credit,
+    html.dark #articleModal .modal-panel,
+    html.dark #checklist .bg-white\/95 {
+      box-shadow:
+        0 16px 34px -12px rgba(0, 0, 0, 0.58),
+        0 6px 14px -4px rgba(0, 0, 0, 0.36),
+        inset 0 1px 0 rgba(255, 255, 255, 0.10),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.35) !important;
+    }
+
+    html.dark .warm-card-hover:hover,
+    html.dark .logo-tile:hover {
+      box-shadow:
+        0 24px 44px -14px rgba(0, 0, 0, 0.68),
+        0 10px 20px -6px rgba(13, 148, 136, 0.24),
+        inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+    }
+
+    .warm-card-hover {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.2s ease;
+    }
+
+    /* Subtle decorative patterns for each article card */
+    .article-card-patterned {
+      position: relative;
+      background-image:
+        radial-gradient(circle at 96% 8%, var(--card-tint, rgba(13, 148, 136, 0.12)) 0%, transparent 46%),
+        radial-gradient(circle at 4% 96%, var(--card-tint-2, rgba(245, 158, 11, 0.09)) 0%, transparent 42%),
+        radial-gradient(rgba(20, 83, 45, 0.065) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 18px 18px;
+    }
+    .article-card-patterned::after {
+      content: "";
+      position: absolute;
+      right: -28px;
+      bottom: -28px;
+      width: 112px;
+      height: 112px;
+      border-radius: 9999px;
+      border: 14px solid var(--card-ring, rgba(13, 148, 136, 0.08));
+      pointer-events: none;
+    }
+    .article-card-patterned::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      width: 68px;
+      height: 68px;
+      background-image: repeating-linear-gradient(
+        -45deg,
+        var(--card-stripe, rgba(20, 83, 45, 0.055)) 0px,
+        var(--card-stripe, rgba(20, 83, 45, 0.055)) 2px,
+        transparent 2px,
+        transparent 9px
+      );
+      border-radius: 16px;
+      pointer-events: none;
+    }
+    html.dark .article-card-patterned {
+      background-image:
+        radial-gradient(circle at 96% 8%, var(--card-tint-dark, rgba(45, 212, 191, 0.13)) 0%, transparent 48%),
+        radial-gradient(circle at 4% 96%, rgba(251, 191, 36, 0.07) 0%, transparent 42%),
+        radial-gradient(rgba(215, 242, 223, 0.075) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 18px 18px;
+    }
+    html.dark .article-card-patterned::after {
+      border-color: rgba(94, 234, 212, 0.09);
+    }
+    html.dark .article-card-patterned::before {
+      background-image: repeating-linear-gradient(
+        -45deg,
+        rgba(215, 242, 223, 0.06) 0px,
+        rgba(215, 242, 223, 0.06) 2px,
+        transparent 2px,
+        transparent 9px
+      );
+    }
+
+    .contract-paper {
+      background: #FFFFFF;
+      border: 1px solid #DED5C3;
+      box-shadow: 0 10px 30px -12px rgba(28, 25, 23, 0.16);
+      font-size: 16px;
+      line-height: 2.05;
+    }
+
+    .contract-blank {
+      display: inline-block;
+      min-width: 78px;
+      max-width: 100%;
+      border-bottom: 1.5px dotted #78716C;
+      text-align: center;
+      color: #57534E;
+      padding: 0 4px;
+      margin: 0 2px;
+      vertical-align: baseline;
+      line-height: 1.25;
+    }
+
+    .author-credit {
+      background-color: #FFFFFF !important;
+      background-image:
+        linear-gradient(145deg, #FFFFFF 0%, #ECFDF5 58%, #FEF3C7 100%),
+        radial-gradient(rgba(20, 83, 45, 0.05) 1px, transparent 1px) !important;
+      background-size: 100% 100%, 12px 12px !important;
+      border: 1.5px solid #14532D !important;
+      border-right: 4px solid #0D9488 !important;
+      box-shadow:
+        0 18px 34px -10px rgba(20, 83, 45, 0.34),
+        0 8px 16px -6px rgba(28, 25, 23, 0.22),
+        inset 0 2px 0 rgba(255, 255, 255, 0.96),
+        inset 0 -2px 0 rgba(20, 83, 45, 0.10) !important;
+    }
+
+    html.dark .author-credit {
+      background-color: #16261E !important;
+      background-image:
+        linear-gradient(145deg, #1A2F24 0%, #153129 60%, #2C2615 100%),
+        radial-gradient(rgba(94, 234, 212, 0.08) 1px, transparent 1px) !important;
+      background-size: 100% 100%, 12px 12px !important;
+      border: 1.5px solid #2DD4BF !important;
+      border-right: 4px solid #F59E0B !important;
+      box-shadow:
+        0 20px 38px -10px rgba(0, 0, 0, 0.72),
+        0 8px 18px -6px rgba(13, 148, 136, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    }
+
+    .logo-tile {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .logo-tile:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px -10px rgba(20, 83, 45, 0.16);
+    }
+
+    .tab-pill {
+      transition: all 0.2s ease;
+    }
+
+    /* Clean borderless text buttons (no box) + sparkling shimmer text sweep on hover */
+    @keyframes textSparkleSweep {
+      0% { background-position: 200% 50%; }
+      100% { background-position: -200% 50%; }
+    }
+
+    .text-btn-clean {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 2px;
+      background: transparent !important;
+      background-image: none !important;
+      border: none !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      color: #44403C;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.18s ease, color 0.2s ease;
+    }
+
+    .text-btn-clean::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2.5px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #14532D 0%, #0D9488 50%, #F59E0B 100%);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .text-btn-clean::after {
+      display: none !important;
+    }
+
+    .text-btn-clean.is-active-text {
+      color: #14532D !important;
+      font-weight: 800;
+    }
+
+    .text-btn-clean.is-active-text::before {
+      transform: scaleX(1);
+    }
+
+    .text-btn-clean:not(:hover),
+    .text-btn-clean#downloadPdfBtn:not(:hover),
+    .text-btn-clean#printContractBtn:not(:hover) {
+      background: transparent !important;
+      background-image: none !important;
+      border: none !important;
+      box-shadow: none !important;
+    }
+
+    /* Animated sparkling shimmer on hover */
+    .text-btn-clean:hover,
+    .text-btn-clean#downloadPdfBtn:hover,
+    .text-btn-clean#printContractBtn:hover {
+      background-image: linear-gradient(
+        110deg,
+        #14532D 0%,
+        #14532D 32%,
+        #5EEAD4 44%,
+        #FDE68A 50%,
+        #FFFFFF 54%,
+        #0D9488 62%,
+        #14532D 76%,
+        #14532D 100%
+      ) !important;
+      background-size: 260% 100% !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      color: transparent !important;
+      text-shadow: none !important;
+      border: none !important;
+      box-shadow: none !important;
+      filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.35));
+      animation: textSparkleSweep 1.6s linear infinite;
+      transform: translateY(-1px);
+    }
+
+    .text-btn-clean:hover::before {
+      transform: scaleX(1);
+    }
+
+    html.dark .text-btn-clean {
+      color: #C7D4CC;
+    }
+    html.dark .text-btn-clean.is-active-text {
+      color: #5EEAD4 !important;
+    }
+    html.dark .text-btn-clean:hover {
+      background-image: linear-gradient(
+        110deg,
+        #99F6E4 0%,
+        #99F6E4 30%,
+        #FFFFFF 48%,
+        #FDE68A 55%,
+        #5EEAD4 66%,
+        #99F6E4 100%
+      ) !important;
+      background-size: 260% 100% !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      color: transparent !important;
+      filter: drop-shadow(0 0 7px rgba(94, 234, 212, 0.48));
+    }
+
+    /* Tactile decorative patterns for interactive buttons */
+    button,
+    .tab-pill,
+    .quick-chip,
+    #downloadPdfBtn,
+    .nav-link,
+    a[href="#contracts"],
+    a[href="#checklist"] {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    button:not(:disabled):active,
+    .tab-pill:active,
+    .quick-chip:active,
+    #downloadPdfBtn:active,
+    a[href="#contracts"]:active,
+    a[href="#checklist"]:active {
+      transform: scale(0.97) !important;
+    }
+
+    /* Active & primary emerald buttons: fine diagonal pattern + gentle shine sweep */
+    .tab-pill-active,
+    #downloadPdfBtn,
+    #backToTopBtn,
+    #closeModalFooterBtn,
+    a[href="#contracts"].bg-\[\#14532D\],
+    .font-ctl.active-ctl,
+    .theme-ctl.active-ctl {
+      background-image:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, transparent 45%, rgba(255, 255, 255, 0.08) 100%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(255, 255, 255, 0.07) 0px,
+          rgba(255, 255, 255, 0.07) 2px,
+          transparent 2px,
+          transparent 8px
+        ) !important;
+    }
+
+    /* Warm amber action button subtle woven pattern */
+    a[href="#checklist"].bg-\[\#F59E0B\] {
+      background-image:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, transparent 50%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(255, 255, 255, 0.14) 0px,
+          rgba(255, 255, 255, 0.14) 2px,
+          transparent 2px,
+          transparent 8px
+        ) !important;
+    }
+
+    /* Subtle dot-shimmer pattern on secondary/outline buttons & chips */
+    .tab-pill:not(.tab-pill-active),
+    .quick-chip,
+    #printContractBtn,
+    #checkAllBtn,
+    #resetChecklistBtn,
+    #clearSearchBtn,
+    #mobileMenuBtn {
+      background-image: radial-gradient(rgba(13, 148, 136, 0.10) 1px, transparent 1px);
+      background-size: 10px 10px;
+    }
+
+    .tab-pill:not(.tab-pill-active):hover,
+    .quick-chip:hover,
+    #printContractBtn:hover,
+    #checkAllBtn:hover,
+    #resetChecklistBtn:hover,
+    #mobileMenuBtn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px -8px rgba(20, 83, 45, 0.28);
+    }
+
+    /* Glossy hover sheen sweep on main buttons */
+    .tab-pill-active::after,
+    #downloadPdfBtn::after,
+    a[href="#contracts"].bg-\[\#14532D\]::after,
+    a[href="#checklist"].bg-\[\#F59E0B\]::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.26), transparent);
+      transform: translateX(-160%) skewX(-20deg);
+      transition: transform 0.55s ease;
+      pointer-events: none;
+    }
+    .tab-pill-active:hover::after,
+    #downloadPdfBtn:hover::after,
+    a[href="#contracts"].bg-\[\#14532D\]:hover::after,
+    a[href="#checklist"].bg-\[\#F59E0B\]:hover::after {
+      transform: translateX(300%) skewX(-20deg);
+    }
+
+    html.dark .tab-pill:not(.tab-pill-active),
+    html.dark .quick-chip,
+    html.dark #printContractBtn,
+    html.dark #checkAllBtn,
+    html.dark #resetChecklistBtn,
+    html.dark #mobileMenuBtn {
+      background-image: radial-gradient(rgba(94, 234, 212, 0.12) 1px, transparent 1px);
+      background-size: 10px 10px;
+    }
+
+    .tab-pill-active {
+      background: var(--emerald-deep);
+      color: #FFFFFF;
+      border-color: var(--emerald-deep);
+      box-shadow: 0 6px 14px -6px rgba(20, 83, 45, 0.45);
+    }
+
+    .nav-link-active {
+      color: var(--emerald-deep);
+      background: var(--teal-soft);
+      border-color: rgba(13, 148, 136, 0.28);
+    }
+
+    .checklist-item input:checked + .check-box {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+    }
+
+    .checklist-item input:checked ~ .check-content .check-title {
+      text-decoration: line-through;
+      color: #78716C;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 18mm 20mm;
+      }
+      body {
+        background: #FFFFFF !important;
+        font-family: "TH Sarabun PSK", "THSarabunNew", "Sarabun", sans-serif !important;
+        font-size: 16pt !important;
+        color: #000000 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      #contracts {
+        padding: 0 !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+      .print-only-active {
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        border-radius: 0 !important;
+      }
+    }
+    /* ===== iPhone / iOS Frosted Glass & Recessed Embedded Boxes ===== */
+    /* Remove decorative dot/stripe/ring patterns from all content boxes (keep big headers intact) */
+    .article-card-patterned::before,
+    .article-card-patterned::after,
+    .logo-tile::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    .warm-card,
+    .article-card-patterned,
+    .logo-tile,
+    #checklist .bg-white\/95,
+    #articleModal .modal-panel {
+      background-color: rgba(255, 255, 255, 0.14) !important;
+      background-image: linear-gradient(
+        135deg,
+        rgba(20, 83, 45, 0.08) 0%,
+        rgba(255, 255, 255, 0.04) 42%,
+        rgba(255, 255, 255, 0.20) 78%,
+        rgba(255, 255, 255, 0.34) 100%
+      ) !important;
+      backdrop-filter: blur(2.5px) saturate(165%) !important;
+      -webkit-backdrop-filter: blur(2.5px) saturate(165%) !important;
+      border: 1px solid rgba(20, 83, 45, 0.16) !important;
+      border-top-color: rgba(20, 83, 45, 0.24) !important;
+      border-left-color: rgba(20, 83, 45, 0.18) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.85) !important;
+      border-right-color: rgba(255, 255, 255, 0.68) !important;
+      box-shadow:
+        inset 0 4px 12px rgba(15, 45, 28, 0.20),
+        inset 3px 3px 10px rgba(0, 0, 0, 0.12),
+        inset 0 -2px 3px rgba(255, 255, 255, 0.82),
+        inset -2px -2px 4px rgba(255, 255, 255, 0.50),
+        0 1px 0 rgba(255, 255, 255, 0.72),
+        0 -1px 0 rgba(15, 45, 28, 0.10) !important;
+    }
+
+    .warm-card-hover:hover,
+    .logo-tile:hover {
+      background-color: rgba(255, 255, 255, 0.20) !important;
+      border-top-color: rgba(13, 148, 136, 0.36) !important;
+      border-left-color: rgba(13, 148, 136, 0.28) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.92) !important;
+      border-right-color: rgba(255, 255, 255, 0.78) !important;
+      transform: translateY(1px);
+      box-shadow:
+        inset 0 6px 15px rgba(15, 45, 28, 0.24),
+        inset 3px 4px 12px rgba(0, 0, 0, 0.14),
+        inset 0 -2px 4px rgba(255, 255, 255, 0.90),
+        inset -2px -2px 5px rgba(255, 255, 255, 0.58),
+        0 1px 0 rgba(255, 255, 255, 0.80) !important;
+    }
+
+    /* Dark Mode Recessed / Sunken Glass */
+    html.dark .warm-card,
+    html.dark .article-card-patterned,
+    html.dark .logo-tile,
+    html.dark #checklist .bg-white\/95,
+    html.dark #articleModal .modal-panel {
+      background-color: rgba(10, 18, 14, 0.28) !important;
+      background-image: linear-gradient(
+        135deg,
+        rgba(0, 0, 0, 0.22) 0%,
+        rgba(0, 0, 0, 0.06) 45%,
+        rgba(255, 255, 255, 0.05) 82%,
+        rgba(94, 234, 212, 0.08) 100%
+      ) !important;
+      backdrop-filter: blur(2.5px) saturate(160%) !important;
+      -webkit-backdrop-filter: blur(2.5px) saturate(160%) !important;
+      border: 1px solid rgba(0, 0, 0, 0.45) !important;
+      border-top-color: rgba(0, 0, 0, 0.62) !important;
+      border-left-color: rgba(0, 0, 0, 0.52) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.22) !important;
+      border-right-color: rgba(255, 255, 255, 0.16) !important;
+      box-shadow:
+        inset 0 5px 14px rgba(0, 0, 0, 0.58),
+        inset 3px 3px 10px rgba(0, 0, 0, 0.42),
+        inset 0 -1.5px 2px rgba(255, 255, 255, 0.16),
+        inset -1px -1px 3px rgba(94, 234, 212, 0.10),
+        0 1px 0 rgba(255, 255, 255, 0.14) !important;
+    }
+
+    html.dark .warm-card-hover:hover,
+    html.dark .logo-tile:hover {
+      background-color: rgba(14, 24, 18, 0.36) !important;
+      border-bottom-color: rgba(94, 234, 212, 0.32) !important;
+      border-right-color: rgba(94, 234, 212, 0.22) !important;
+      transform: translateY(1px);
+      box-shadow:
+        inset 0 7px 18px rgba(0, 0, 0, 0.68),
+        inset 4px 4px 12px rgba(0, 0, 0, 0.48),
+        inset 0 -1.5px 3px rgba(94, 234, 212, 0.22),
+        0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    }
+    /* Crisp solid black for all non-heading body text in Light Mode so it pops over the motion frames */
+    html:not(.dark) main p,
+    html:not(.dark) #lawNumbers .text-\[\#44403C\],
+    html:not(.dark) .text-\[\#44403C\],
+    html:not(.dark) .text-\[\#57534E\],
+    html:not(.dark) .text-\[\#78716C\],
+    html:not(.dark) .text-\[\#292524\],
+    html:not(.dark) .check-title {
+      color: #0F0F0F !important;
+    }
+
+    /* Rich animated emerald-green gradient shimmer for all main section headings */
+    @keyframes headingGradientFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    main section h2 {
+      display: inline-block;
+      background-image: linear-gradient(
+        105deg,
+        #14532D 0%,
+        #14532D 40%,
+        #3F875E 50%,
+        #14532D 60%,
+        #14532D 100%
+      ) !important;
+      background-size: 240% 100% !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      color: transparent !important;
+      text-shadow: none !important;
+      filter: none !important;
+      background-position: 15% 50%;
+      will-change: background-position;
+    }
+
+    html.dark main section h2 {
+      background-image: linear-gradient(
+        105deg,
+        #86EFAC 0%,
+        #86EFAC 40%,
+        #DCFCE7 50%,
+        #86EFAC 60%,
+        #86EFAC 100%
+      ) !important;
+      background-size: 240% 100% !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      color: transparent !important;
+      text-shadow: none !important;
+      filter: none !important;
+      background-position: 15% 50%;
+      will-change: background-position;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      main section h2 {
+        animation: none !important;
+      }
+    }
+
+    /* Clean pattern-free translucent glass pills for checklist action buttons with crisp white text */
+    #resetChecklistBtn,
+    #checkAllBtn {
+      background-color: rgba(28, 42, 66, 0.36) !important;
+      background-image: none !important;
+      background-size: auto !important;
+      color: #FFFFFF !important;
+      backdrop-filter: blur(2.5px) saturate(165%) !important;
+      -webkit-backdrop-filter: blur(2.5px) saturate(165%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.38) !important;
+      box-shadow:
+        inset 0 3px 8px rgba(0, 0, 0, 0.18),
+        inset 0 -1.5px 2px rgba(255, 255, 255, 0.35),
+        0 1px 0 rgba(255, 255, 255, 0.35) !important;
+    }
+
+    #checkAllBtn {
+      color: #FFFFFF !important;
+    }
+    #resetChecklistBtn:hover {
+      background-color: rgba(153, 27, 27, 0.56) !important;
+      color: #FFFFFF !important;
+      transform: translateY(-1px);
+    }
+    #checkAllBtn:hover {
+      background-color: rgba(39, 77, 138, 0.62) !important;
+      color: #FFFFFF !important;
+      transform: translateY(-1px);
+    }
+
+    html.dark #resetChecklistBtn,
+    html.dark #checkAllBtn {
+      background-color: rgba(18, 30, 24, 0.38) !important;
+      background-image: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.16) 0%,
+        rgba(255, 255, 255, 0.04) 45%,
+        rgba(94, 234, 212, 0.10) 100%
+      ) !important;
+      border: 1px solid rgba(255, 255, 255, 0.26) !important;
+      color: #E2EAE4 !important;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.28),
+        0 8px 20px -8px rgba(0, 0, 0, 0.58) !important;
+    }
+
+    /* Clean pattern-free glossy frosted-glass Hero CTA buttons */
+    a[href="#contracts"].bg-\[\#14532D\] {
+      background-color: rgba(20, 83, 45, 0.72) !important;
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.04) 55%, rgba(94, 234, 212, 0.14) 100%) !important;
+      backdrop-filter: blur(14px) saturate(160%) !important;
+      -webkit-backdrop-filter: blur(14px) saturate(160%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.45) !important;
+      color: #FFFFFF !important;
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.48),
+        0 10px 24px -8px rgba(20, 83, 45, 0.42) !important;
+    }
+    a[href="#contracts"].bg-\[\#14532D\]:hover {
+      background-color: rgba(20, 83, 45, 0.86) !important;
+      transform: translateY(-2px);
+    }
+
+    a[href="#checklist"].bg-\[\#F59E0B\] {
+      background-color: rgba(245, 158, 11, 0.68) !important;
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.36) 0%, rgba(255, 255, 255, 0.06) 55%, rgba(254, 243, 199, 0.20) 100%) !important;
+      backdrop-filter: blur(14px) saturate(160%) !important;
+      -webkit-backdrop-filter: blur(14px) saturate(160%) !important;
+      border: 1px solid rgba(255, 255, 255, 0.55) !important;
+      color: #1C1917 !important;
+      text-shadow: none !important;
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.62),
+        0 10px 24px -8px rgba(180, 83, 9, 0.36) !important;
+    }
+    a[href="#checklist"].bg-\[\#F59E0B\]:hover {
+      background-color: rgba(217, 119, 6, 0.84) !important;
+      color: #FFFFFF !important;
+      text-shadow: none !important;
+      transform: translateY(-2px);
+    }
+
+    /* Solid opaque popups / modals for crystal-clear reading */
+    #articleModal .modal-panel,
+    #dekaModal .modal-panel {
+      background: #FBF7F0 !important;
+      background-image: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: 1.5px solid #D9CCB6 !important;
+      box-shadow: 0 24px 60px -12px rgba(20, 40, 28, 0.38) !important;
+    }
+
+    html.dark #articleModal .modal-panel,
+    html.dark #dekaModal .modal-panel {
+      background: #16221B !important;
+      background-image: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      border: 1.5px solid #2F473A !important;
+      box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.72) !important;
+    }
+
+    /* Solid toast popup */
+    #toast {
+      background: #14532D !important;
+      color: #FFFFFF !important;
+      backdrop-filter: none !important;
+    }
+
+    /* ===== Seamless Unified Video / Motion Canvas Zone ===== */
+    #seamlessContentZone {
+      position: relative;
+      background: transparent;
+    }
+
+    #seamlessBackdropWrap {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      width: 100%;
+      margin-bottom: -100vh;
+      overflow: hidden;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    #seamlessBgVideo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    #seamlessBgVideo.is-ready {
+      opacity: 0.45;
+    }
+
+    #seamlessBgCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    #seamlessOverlayScrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(251, 247, 240, 0.56) 0%,
+        rgba(251, 247, 240, 0.44) 50%,
+        rgba(251, 247, 240, 0.58) 100%
+      );
+      pointer-events: none;
+    }
+
+    html.dark #seamlessOverlayScrim {
+      background: linear-gradient(
+        180deg,
+        rgba(12, 19, 15, 0.66) 0%,
+        rgba(12, 19, 15, 0.54) 50%,
+        rgba(12, 19, 15, 0.68) 100%
+      );
+    }
+
+    #seamlessContentZone > section {
+      position: relative;
+      z-index: 1;
+      background: transparent !important;
+      border-bottom: none !important;
+    }
+
+    #seamlessContentZone .hero-bg-img,
+    #seamlessContentZone .hero-scrim,
+    #seamlessContentZone .knowledge-bg-img,
+    #seamlessContentZone .knowledge-scrim {
+      display: none !important;
+    }
+
+    #seamlessContentZone .hero-surface::before {
+      display: none !important;
+    }
+
+    /* ===== Courthouse Royal Navy + Antique Gold + Warm Ivory Theme (matches 240-frame bg) ===== */
+    :root {
+      --cream: #FCF9F2;
+      --cream-dark: #F3ECDD;
+      --emerald-deep: #274D8A;     /* Bright Courthouse Sapphire Blue */
+      --emerald-mid: #3B6AB0;      /* Lighter Slate Blue */
+      --teal: #C98E2E;             /* Warm Honey Brass Gold */
+      --teal-soft: #FBF4E4;        /* Sunlit Ivory */
+      --amber: #C98E2E;
+      --amber-soft: #FDF3D7;
+      --coral: #B45309;
+      --ink: #24211E;
+      --muted: #524B43;
+      --border: #E2D6BF;
+    }
+
+    /* Brighter sunlit warm ivory scrim: keeps whole page airy & easy to read */
+    #seamlessOverlayScrim {
+      background: linear-gradient(
+        180deg,
+        rgba(255, 252, 245, 0.42) 0%,
+        rgba(255, 250, 240, 0.56) 48%,
+        rgba(253, 248, 238, 0.74) 100%
+      ) !important;
+    }
+    html.dark #seamlessOverlayScrim {
+      background: linear-gradient(
+        180deg,
+        rgba(27, 41, 64, 0.42) 0%,
+        rgba(24, 37, 58, 0.48) 50%,
+        rgba(22, 33, 52, 0.58) 100%
+      ) !important;
+    }
+
+    /* Scroll progress bar: Sapphire Blue -> Warm Honey Gold */
+    #scrollProgressBar {
+      background: linear-gradient(90deg, #274D8A 0%, #477DC9 52%, #E0A944 100%) !important;
+    }
+
+    /* Remap primary headings & accents to bright Sapphire Blue */
+    html:not(.dark) .text-\[\#14532D\],
+    html:not(.dark) .text-\[\#166534\],
+    html:not(.dark) .hover\:text-\[\#14532D\]:hover {
+      color: #21457D !important;
+    }
+    html.dark .text-\[\#14532D\],
+    html.dark .text-\[\#166534\],
+    html.dark .hover\:text-\[\#14532D\]:hover {
+      color: #FDE68A !important;
+    }
+
+    /* Secondary accents -> Friendly Slate Blue & Honey Gold */
+    html:not(.dark) .text-\[\#0F766E\],
+    html:not(.dark) .text-\[\#0D9488\] {
+      color: #3563A8 !important;
+    }
+    html.dark .text-\[\#0F766E\],
+    html.dark .text-\[\#0D9488\] {
+      color: #BAE6FD !important;
+    }
+    html:not(.dark) .text-\[\#92400E\],
+    html:not(.dark) .text-\[\#78350F\] {
+      color: #A66E18 !important;
+    }
+    html.dark .text-\[\#92400E\],
+    html.dark .text-\[\#78350F\] {
+      color: #FDE047 !important;
+    }
+
+    /* Section headings: crisp bright Sapphire Blue gradient sheen (Light) / Champagne Gold (Dark) */
+    main section h2 {
+      background-image: linear-gradient(
+        105deg,
+        #1E4078 0%,
+        #1E4078 38%,
+        #4F84CF 50%,
+        #1E4078 62%,
+        #1E4078 100%
+      ) !important;
+    }
+    html.dark main section h2 {
+      background-image: linear-gradient(
+        105deg,
+        #FEF08A 0%,
+        #FEF08A 40%,
+        #FFFFFF 50%,
+        #FEF08A 60%,
+        #FEF08A 100%
+      ) !important;
+    }
+
+    /* Soft warm ivory header surface */
+    header {
+      background-color: rgba(255, 252, 246, 0.92) !important;
+      border-bottom-color: rgba(201, 162, 102, 0.28) !important;
+    }
+    html.dark header {
+      background-color: rgba(28, 42, 66, 0.90) !important;
+      border-bottom-color: rgba(224, 169, 68, 0.28) !important;
+    }
+
+    /* Active nav link & soft badges */
+    .nav-link-active {
+      color: #21457D !important;
+      background: rgba(59, 106, 176, 0.12) !important;
+      border-color: rgba(59, 106, 176, 0.28) !important;
+    }
+    html.dark .nav-link-active {
+      color: #FDE68A !important;
+      background: rgba(253, 230, 138, 0.14) !important;
+      border-color: rgba(253, 230, 138, 0.34) !important;
+    }
+
+    html:not(.dark) .bg-\[\#ECFDF5\] {
+      background-color: rgba(251, 244, 228, 0.88) !important;
+    }
+    html.dark .bg-\[\#ECFDF5\] {
+      background-color: rgba(39, 59, 92, 0.72) !important;
+    }
+
+    /* Hero CTA buttons: Bright Sapphire Blue + Warm Honey Gold */
+    a[href="#contracts"].bg-\[\#14532D\] {
+      background-color: rgba(39, 77, 138, 0.84) !important;
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.06) 55%, rgba(224, 169, 68, 0.18) 100%) !important;
+      border-color: rgba(255, 255, 255, 0.48) !important;
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.45),
+        0 10px 24px -8px rgba(39, 77, 138, 0.40) !important;
+    }
+    a[href="#contracts"].bg-\[\#14532D\]:hover {
+      background-color: rgba(30, 64, 120, 0.94) !important;
+    }
+
+    a[href="#checklist"].bg-\[\#F59E0B\] {
+      background-color: rgba(232, 179, 76, 0.84) !important;
+      background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0.08) 55%, rgba(254, 243, 199, 0.28) 100%) !important;
+      border-color: rgba(255, 255, 255, 0.60) !important;
+      color: #1C1917 !important;
+      box-shadow:
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.65),
+        0 10px 24px -8px rgba(166, 110, 24, 0.36) !important;
+    }
+    a[href="#checklist"].bg-\[\#F59E0B\]:hover {
+      background-color: rgba(201, 142, 46, 0.94) !important;
+      color: #FFFFFF !important;
+    }
+
+    /* Course strip gradient below Hero (brighter welcoming blue) */
+    .hero-surface > div.bg-gradient-to-r {
+      background-image: linear-gradient(90deg, #244A85 0%, #3A6AB2 50%, #244A85 100%) !important;
+    }
+
+    /* Split CTA "อ่านเต็ม | ->": lighter translucent Sapphire glass */
+    .split-cta {
+      border-color: rgba(39, 77, 138, 0.30) !important;
+      background: rgba(39, 77, 138, 0.14) !important;
+      color: #1E4078 !important;
+      box-shadow:
+        inset 0 2px 5px rgba(39, 77, 138, 0.16),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.60) !important;
+    }
+    .split-cta-arrow {
+      border-left-color: rgba(39, 77, 138, 0.26) !important;
+      background: rgba(39, 77, 138, 0.09) !important;
+      color: #1E4078 !important;
+    }
+    article:hover .split-cta {
+      border-color: rgba(39, 77, 138, 0.48) !important;
+    }
+    article:hover .split-cta-label {
+      background: rgba(39, 77, 138, 0.56) !important;
+      color: #FFFFFF !important;
+    }
+    article:hover .split-cta-arrow {
+      background: rgba(39, 77, 138, 0.22) !important;
+    }
+    html.dark .split-cta {
+      border-color: rgba(253, 230, 138, 0.42) !important;
+      background: rgba(32, 48, 76, 0.44) !important;
+      color: #FEF3C7 !important;
+    }
+    html.dark .split-cta-arrow {
+      border-left-color: rgba(253, 230, 138, 0.32) !important;
+      background: rgba(32, 48, 76, 0.30) !important;
+      color: #FDE68A !important;
+    }
+    html.dark article:hover .split-cta-label {
+      background: rgba(201, 142, 46, 0.56) !important;
+      color: #FFFFFF !important;
+    }
+    html.dark article:hover .split-cta-arrow {
+      background: rgba(201, 142, 46, 0.26) !important;
+    }
+
+    /* Recessed warm ivory glass cards harmonized with lighter Sapphire + Gold shadows */
+    .warm-card,
+    .article-card-patterned,
+    .logo-tile,
+    #checklist .bg-white\/95 {
+      background-color: rgba(255, 252, 246, 0.22) !important;
+      background-image: linear-gradient(
+        135deg,
+        rgba(39, 77, 138, 0.05) 0%,
+        rgba(255, 251, 244, 0.10) 42%,
+        rgba(255, 253, 248, 0.28) 78%,
+        rgba(255, 255, 255, 0.42) 100%
+      ) !important;
+      border-top-color: rgba(39, 77, 138, 0.20) !important;
+      border-left-color: rgba(39, 77, 138, 0.15) !important;
+      border-bottom-color: rgba(255, 255, 255, 0.88) !important;
+      border-right-color: rgba(255, 255, 255, 0.74) !important;
+      box-shadow:
+        inset 0 4px 11px rgba(39, 77, 138, 0.15),
+        inset 2px 3px 9px rgba(90, 62, 32, 0.08),
+        inset 0 -2px 3px rgba(255, 255, 255, 0.86),
+        inset -2px -2px 4px rgba(255, 255, 255, 0.56),
+        0 1px 0 rgba(255, 255, 255, 0.78) !important;
+    }
+    html.dark .warm-card,
+    html.dark .article-card-patterned,
+    html.dark .logo-tile,
+    html.dark #checklist .bg-white\/95 {
+      background-color: rgba(32, 48, 76, 0.34) !important;
+      background-image: linear-gradient(
+        135deg,
+        rgba(12, 20, 34, 0.20) 0%,
+        rgba(28, 44, 70, 0.08) 45%,
+        rgba(255, 255, 255, 0.06) 82%,
+        rgba(224, 169, 68, 0.10) 100%
+      ) !important;
+      border-bottom-color: rgba(253, 230, 138, 0.26) !important;
+      border-right-color: rgba(253, 230, 138, 0.18) !important;
+    }
+
+    /* Checklist progress bar, checkboxes, back-to-top button, active controls */
+    #checklistBar {
+      background: linear-gradient(90deg, #274D8A 0%, #4F84CF 58%, #E0A944 100%) !important;
+    }
+    .checklist-item input:checked + .check-box {
+      background: #274D8A !important;
+      border-color: #274D8A !important;
+      color: #FEF08A !important;
+    }
+    .check-box {
+      border-color: rgba(39, 77, 138, 0.45) !important;
+    }
+    #checkAllBtn {
+      color: #FFFFFF !important;
+    }
+    #backToTopBtn,
+    #closeModalFooterBtn,
+    .font-ctl.active-ctl,
+    .theme-ctl.active-ctl {
+      background-color: #274D8A !important;
+      color: #FFFFFF !important;
+    }
+    #toast {
+      background: #274D8A !important;
+      color: #FEF3C7 !important;
+    }
+
+    /* Text-only clean button hover shimmer -> Sapphire + Gold */
+    html:not(.dark) .text-btn-clean.is-active,
+    html:not(.dark) .text-btn-clean[aria-selected="true"] {
+      color: #1E4078 !important;
+      border-bottom-color: #C98E2E !important;
+    }
+    html:not(.dark) .text-btn-clean:hover {
+      background-image: linear-gradient(
+        110deg,
+        #1E4078 0%,
+        #1E4078 30%,
+        #4F84CF 48%,
+        #E0A944 56%,
+        #1E4078 100%
+      ) !important;
+    }
+
+    /* KPI two-tone progress underline */
+    .kpi-underline::after {
+      background: linear-gradient(90deg, #274D8A 0%, #E0A944 100%) !important;
+    }
+
+    /* Solid modals warm cream / twilight slate blue */
+    #articleModal .modal-panel,
+    #dekaModal .modal-panel {
+      background: #FCF9F2 !important;
+      border-color: #DDD0B8 !important;
+    }
+    html.dark #articleModal .modal-panel,
+    html.dark #dekaModal .modal-panel {
+      background: #22324D !important;
+      border-color: #3D547A !important;
+    }
+
+    /* Footer warm cream / twilight slate blue */
+    footer {
+      background-color: #FCF9F2 !important;
+      border-top-color: #E2D6BF !important;
+    }
+    html.dark footer {
+      background-color: #1E2C44 !important;
+      border-top-color: #364B6E !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased">
+
+  <!-- Sticky Navbar -->
+  <header class="no-print sticky top-0 z-40 bg-[#FFFFFF]/95 backdrop-blur-md border-b border-[#E5DAC6]">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-2 sm:gap-3">
+      <!-- Brand using real scales of justice icon from Icons8 -->
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 min-w-0">
+        <img
+          src="./assets/logos/scales-color.png"
+          alt="โลโก้ตราชั่งแห่งความยุติธรรม"
+          class="w-9 h-9 sm:w-10 sm:h-10 object-contain rounded-xl bg-[#ECFDF5] p-1 border border-[#0D9488]/25 shadow-sm shrink-0"
+        />
+        <div class="flex flex-col gap-0.5 min-w-0">
+          <div class="text-base sm:text-lg xl:text-xl font-bold text-[#14532D] leading-normal truncate">คู่มือกฎหมายเงินกู้</div>
+          <div class="hidden sm:block text-xs text-[#57534E] leading-normal truncate">ฉบับประชาชน • อ้างอิงกฎหมายไทย</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden xl:flex items-center gap-1 text-sm font-semibold whitespace-nowrap">
+        <a href="#knowledge" class="nav-link px-3 py-1.5 rounded-full border border-transparent hover:bg-[#ECFDF5] hover:text-[#14532D] transition">คลังความรู้</a>
+        <a href="#contracts" class="nav-link px-3 py-1.5 rounded-full border border-transparent hover:bg-[#ECFDF5] hover:text-[#14532D] transition">ตัวอย่างสัญญา</a>
+        <a href="#checklist" class="nav-link px-3 py-1.5 rounded-full border border-transparent hover:bg-[#ECFDF5] hover:text-[#14532D] transition">เช็กลิสต์ก่อนเซ็น</a>
+        <a href="#faq" class="nav-link px-3 py-1.5 rounded-full border border-transparent hover:bg-[#ECFDF5] hover:text-[#14532D] transition">คำถามที่พบบ่อย</a>
+        <a href="#agencies" class="nav-link px-3 py-1.5 rounded-full border border-transparent hover:bg-[#ECFDF5] hover:text-[#14532D] transition">หน่วยงานอ้างอิง</a>
+      </nav>
+
+      <!-- Right Compact Utility Controls (fixed pixel size so they never overflow) -->
+      <div class="flex items-center gap-1.5 shrink-0">
+        <!-- Font Size Controls (desktop/tablet) -->
+        <div class="header-controls header-pill hidden md:inline-flex items-center gap-0.5 p-0.5 rounded-full bg-[#FBF7F0] border border-[#E5DAC6]" role="group" aria-label="ปรับขนาดตัวอักษร">
+          <button type="button" data-font="sm" title="ตัวอักษรเล็ก" class="font-ctl px-2 py-1 rounded-full font-bold text-[#44403C] hover:bg-[#ECFDF5] cursor-pointer transition">ก−</button>
+          <button type="button" data-font="md" title="ตัวอักษรปกติ" class="font-ctl px-2 py-1 rounded-full font-bold text-[#44403C] hover:bg-[#ECFDF5] cursor-pointer transition">ก</button>
+          <button type="button" data-font="lg" title="ตัวอักษรใหญ่" class="font-ctl px-2 py-1 rounded-full font-bold text-[#44403C] hover:bg-[#ECFDF5] cursor-pointer transition">ก+</button>
+        </div>
+
+        <!-- Theme Controls (desktop/tablet: compact icon-only pills) -->
+        <div class="header-controls header-pill hidden md:inline-flex items-center gap-0.5 p-0.5 rounded-full bg-[#FBF7F0] border border-[#E5DAC6]" role="group" aria-label="เลือกโหมดสี">
+          <button type="button" data-theme-mode="light" title="โหมดสว่าง" aria-label="โหมดสว่าง" class="theme-ctl w-7 h-7 rounded-full flex items-center justify-center hover:bg-[#ECFDF5] cursor-pointer transition">☀️</button>
+          <button type="button" data-theme-mode="dark" title="โหมดมืด" aria-label="โหมดมืด" class="theme-ctl w-7 h-7 rounded-full flex items-center justify-center hover:bg-[#ECFDF5] cursor-pointer transition">🌙</button>
+          <button type="button" data-theme-mode="system" title="ตามระบบ" aria-label="ตามระบบ" class="theme-ctl w-7 h-7 rounded-full flex items-center justify-center hover:bg-[#ECFDF5] cursor-pointer transition">💻</button>
+        </div>
+
+        <!-- Mobile / Tablet Menu Toggle -->
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="เปิดเมนู"
+          class="xl:hidden inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#ECFDF5] text-[#14532D] border border-[#0D9488]/25 font-bold text-sm cursor-pointer shrink-0 whitespace-nowrap"
+        >
+          <span>☰</span>
+          <span class="hidden sm:inline">เมนู</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden xl:hidden border-t border-[#E5DAC6] bg-[#FFFFFF] px-4 py-3 space-y-2 text-base font-semibold">
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-[#E5DAC6] md:hidden">
+        <div class="header-controls header-pill inline-flex items-center gap-0.5 p-0.5 rounded-full bg-[#FBF7F0] border border-[#E5DAC6]">
+          <button type="button" data-font="sm" class="font-ctl px-2.5 py-1 rounded-full font-bold text-[#44403C] cursor-pointer">ก−</button>
+          <button type="button" data-font="md" class="font-ctl px-2.5 py-1 rounded-full font-bold text-[#44403C] cursor-pointer">ก</button>
+          <button type="button" data-font="lg" class="font-ctl px-2.5 py-1 rounded-full font-bold text-[#44403C] cursor-pointer">ก+</button>
+        </div>
+        <div class="header-controls header-pill inline-flex items-center gap-0.5 p-0.5 rounded-full bg-[#FBF7F0] border border-[#E5DAC6]">
+          <button type="button" data-theme-mode="light" class="theme-ctl px-2 py-1 rounded-full cursor-pointer">☀️ สว่าง</button>
+          <button type="button" data-theme-mode="dark" class="theme-ctl px-2 py-1 rounded-full cursor-pointer">🌙 มืด</button>
+          <button type="button" data-theme-mode="system" class="theme-ctl px-2 py-1 rounded-full cursor-pointer">💻 ระบบ</button>
+        </div>
+      </div>
+      <a href="#knowledge" class="mobile-nav-link block px-4 py-2 rounded-2xl hover:bg-[#ECFDF5] text-[#14532D]">คลังความรู้กฎหมายเงินกู้</a>
+      <a href="#contracts" class="mobile-nav-link block px-4 py-2 rounded-2xl hover:bg-[#ECFDF5] text-[#14532D]">ตัวอย่างเอกสารสัญญา</a>
+      <a href="#checklist" class="mobile-nav-link block px-4 py-2 rounded-2xl hover:bg-[#ECFDF5] text-[#14532D]">เช็กลิสต์ก่อนเซ็นสัญญา</a>
+      <a href="#faq" class="mobile-nav-link block px-4 py-2 rounded-2xl hover:bg-[#ECFDF5] text-[#14532D]">คำถามที่พบบ่อย (FAQ)</a>
+      <a href="#agencies" class="mobile-nav-link block px-4 py-2 rounded-2xl hover:bg-[#ECFDF5] text-[#14532D]">หน่วยงานอ้างอิงและสายด่วน</a>
+    </div>
+    <div id="scrollProgressBar" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <!-- Seamless Unified Motion Background Wrapper (entire homepage from Hero down to Agencies) -->
+    <div id="seamlessContentZone">
+      <div id="seamlessBackdropWrap" class="no-print" aria-hidden="true">
+        <video id="seamlessBgVideo" muted loop playsinline preload="metadata" poster="./assets/scroll-frames-v2/frame-001.jpg">
+        </video>
+        <canvas id="seamlessBgCanvas"></canvas>
+        <div id="seamlessOverlayScrim"></div>
+      </div>
+
+    <!-- Hero Section over unified scroll animation -->
+    <section class="no-print hero-surface border-b border-[#E5DAC6]">
+
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 text-center space-y-5">
+        <h1 class="hero-anim hero-delay-2 text-2xl sm:text-4xl lg:text-[2.6rem] font-extrabold text-[#14532D] py-1">
+          เรื่องกู้ยืมเงิน รู้ไว้ก่อนเซ็น ปลอดภัยกว่า
+        </h1>
+
+        <p class="hero-anim hero-delay-3 text-base sm:text-lg text-[#292524] max-w-3xl mx-auto font-medium leading-relaxed">
+          คลังความรู้กฎหมายเงินกู้ฉบับประชาชน ค้นหาข้อกฎหมาย ตัวอย่างเอกสารสัญญา เช็กลิสต์ก่อนลงนาม และคำถามที่พบบ่อยครบจบในที่เดียว
+        </p>
+
+        <!-- Unified Live Search Bar -->
+        <div class="hero-anim hero-delay-4 max-w-2xl mx-auto pt-2">
+          <div class="flex items-center gap-2.5 px-4 sm:px-5 py-3 rounded-3xl bg-white shadow-lg border-2 border-[#0D9488]/30 focus-within:border-[#0D9488] transition">
+            <span class="text-lg" aria-hidden="true">🔍</span>
+            <input
+              id="globalSearch"
+              type="text"
+              placeholder="ค้นหาบทความหรือคำถาม เช่น ดอกเบี้ย, 2,000, ทวงหนี้, ค้ำประกัน, แชท..."
+              class="w-full text-sm sm:text-base bg-transparent outline-none text-[#1C1917] placeholder:text-[#78716C] leading-normal"
+            />
+            <button
+              id="clearSearchBtn"
+              type="button"
+              class="hidden px-3 py-1 rounded-full bg-[#FEF3C7] text-[#92400E] font-bold text-xs sm:text-sm cursor-pointer hover:bg-[#FDE68A] transition shrink-0"
+            >
+              ล้างคำค้น
+            </button>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-2 mt-3 text-xs sm:text-sm">
+            <span class="text-[#44403C] font-semibold">คำค้นยอดนิยม:</span>
+            <button data-quick-search="2,000" class="quick-chip px-3 py-1 rounded-full bg-white/85 border border-[#E5DAC6] text-[#14532D] hover:bg-[#ECFDF5] font-semibold cursor-pointer transition">กู้เกิน 2,000</button>
+            <button data-quick-search="ดอกเบี้ย" class="quick-chip px-3 py-1 rounded-full bg-white/85 border border-[#E5DAC6] text-[#14532D] hover:bg-[#ECFDF5] font-semibold cursor-pointer transition">เพดานดอกเบี้ย</button>
+            <button data-quick-search="ทวงหนี้" class="quick-chip px-3 py-1 rounded-full bg-white/85 border border-[#E5DAC6] text-[#14532D] hover:bg-[#ECFDF5] font-semibold cursor-pointer transition">ทวงหนี้</button>
+            <button data-quick-search="ค้ำประกัน" class="quick-chip px-3 py-1 rounded-full bg-white/85 border border-[#E5DAC6] text-[#14532D] hover:bg-[#ECFDF5] font-semibold cursor-pointer transition">ค้ำประกัน</button>
+            <button data-quick-search="แชท" class="quick-chip px-3 py-1 rounded-full bg-white/85 border border-[#E5DAC6] text-[#14532D] hover:bg-[#ECFDF5] font-semibold cursor-pointer transition">ยืมทางแชท</button>
+          </div>
+        </div>
+
+        <!-- Quick Action Buttons -->
+        <div class="hero-anim hero-delay-5 flex flex-wrap items-center justify-center gap-3 pt-2">
+          <a href="#contracts" class="px-5 py-2.5 rounded-full bg-[#14532D] text-white font-bold text-sm sm:text-base shadow-md hover:bg-[#166534] transition">ดูตัวอย่างเอกสารสัญญา</a>
+          <a href="#checklist" class="px-5 py-2.5 rounded-full bg-[#F59E0B] text-[#1C1917] font-bold text-sm sm:text-base shadow-md hover:bg-[#D97706] hover:text-white transition">เปิดเช็กลิสต์ก่อนเซ็น</a>
+        </div>
+
+        <!-- Real Official Logo Trust Strip -->
+        <div class="hero-anim hero-delay-6 pt-4">
+          <div class="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-6 px-2 py-1">
+            <span class="text-xs sm:text-sm font-semibold text-[#57534E]">แหล่งข้อมูลกฎหมายอ้างอิง:</span>
+            <img src="./assets/logos/bot-logo.svg" alt="ธนาคารแห่งประเทศไทย" class="h-6 sm:h-7 w-auto object-contain" title="ธนาคารแห่งประเทศไทย (ธปท.)" />
+            <img src="./assets/logos/moj-seal.svg" alt="กระทรวงยุติธรรม" class="h-7 sm:h-8 w-auto object-contain" title="กระทรวงยุติธรรม" />
+            <img src="./assets/logos/coj-emblem.png" alt="ศาลยุติธรรม" class="h-7 sm:h-8 w-auto object-contain" title="ศาลยุติธรรม" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-width Course Strip (left to right along bottom of Hero) -->
+      <div class="relative z-10 w-full px-4 sm:px-6 lg:px-8 py-3 bg-gradient-to-r from-[#14532D] via-[#0F766E] to-[#14532D] text-white text-center text-xs sm:text-sm md:text-base font-semibold tracking-wide border-t border-white/15 space-y-0.5 leading-relaxed">
+        <div>เว็บไซต์นี้เป็นส่วนหนึ่งของ วิชา กฎหมายหลักประกันทางพาณิชย์และธุรกิจ</div>
+        <div class="text-emerald-100 font-medium">จัดทำโดย 6810870509 ธนพล  จันทร์ดวง</div>
+      </div>
+    </section>
+
+    <!-- Law-in-Numbers KPI Band (seamlessly connected to the flowing background below) -->
+    <section id="lawNumbers" class="no-print kpi-band">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-12 pb-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+          <h2 class="text-lg sm:text-xl font-bold text-[#14532D]">ตัวเลขสำคัญตามกฎหมายเงินกู้ไทย</h2>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-7">
+          <div class="space-y-2">
+            <div class="text-2xl sm:text-4xl font-extrabold text-[#14532D] tabular-nums">
+              <span class="kpi-num" data-target="2000">0</span> <span class="text-base sm:text-lg font-semibold text-[#B45309]">บาท</span>
+            </div>
+            <div class="kpi-underline"><span></span></div>
+            <div class="text-xs sm:text-sm text-[#44403C] leading-relaxed">เกินจำนวนนี้ต้องมีหลักฐานเป็นหนังสือจึงฟ้องได้ (ป.พ.พ. ม.653)</div>
+          </div>
+          <div class="space-y-2">
+            <div class="text-2xl sm:text-4xl font-extrabold text-[#14532D] tabular-nums">
+              <span class="kpi-num" data-target="15">0</span><span class="text-base sm:text-lg font-semibold text-[#B45309]">% ต่อปี</span>
+            </div>
+            <div class="kpi-underline"><span></span></div>
+            <div class="text-xs sm:text-sm text-[#44403C] leading-relaxed">เพดานดอกเบี้ยเงินกู้ระหว่างบุคคลทั่วไป (ป.พ.พ. ม.654)</div>
+          </div>
+          <div class="space-y-2">
+            <div class="text-2xl sm:text-4xl font-extrabold text-[#14532D] tabular-nums">
+              <span class="kpi-num" data-target="60">0</span> <span class="text-base sm:text-lg font-semibold text-[#B45309]">วัน</span>
+            </div>
+            <div class="kpi-underline"><span></span></div>
+            <div class="text-xs sm:text-sm text-[#44403C] leading-relaxed">กำหนดที่เจ้าหนี้ต้องบอกกล่าวผู้ค้ำประกันเมื่อผิดนัด (ม.686)</div>
+          </div>
+          <div class="space-y-2">
+            <div class="text-2xl sm:text-4xl font-extrabold text-[#14532D] tabular-nums">
+              <span class="kpi-num" data-target="5">0</span> / <span class="kpi-num" data-target="10">0</span> <span class="text-base sm:text-lg font-semibold text-[#B45309]">ปี</span>
+            </div>
+            <div class="kpi-underline"><span></span></div>
+            <div class="text-xs sm:text-sm text-[#44403C] leading-relaxed">อายุความฟ้องคดีผ่อนเป็นงวด (5 ปี) / ชำระครั้งเดียว (10 ปี)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Knowledge Base -->
+    <section id="knowledge" class="no-print knowledge-section">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="space-y-1">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-[#14532D]">บทความกฎหมายเงินกู้ที่ควรรู้</h2>
+          </div>
+          <div id="articleCountLabel" class="text-sm sm:text-base font-semibold text-[#0F766E]">แสดง 6 บทความ</div>
+        </div>
+
+        <!-- Category Filter Tabs (clean borderless text buttons) -->
+        <div id="categoryBar" class="flex flex-wrap items-center gap-x-6 gap-y-2 border-b border-[#E5DAC6]/80 pb-2"></div>
+
+        <!-- Article Grid -->
+        <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Sample Contract Documents -->
+    <section id="contracts" class="knowledge-section border-b border-[#E5DAC6]/60">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-6">
+      <div class="no-print space-y-1">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#14532D]">แบบฟอร์มตัวอย่างเอกสารที่พบบ่อย</h2>
+      </div>
+
+      <!-- Contract Selector Tabs + Actions (clean borderless text buttons) -->
+      <div class="no-print flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-[#E5DAC6]/80 pb-2">
+        <div id="contractTabs" class="flex flex-nowrap items-center justify-between sm:justify-start gap-2 sm:gap-7 overflow-x-auto w-full sm:w-auto"></div>
+        <div class="flex flex-wrap items-center gap-5 sm:gap-6">
+          <a id="downloadPdfBtn" href="./assets/forms/real/loan_united.pdf" download class="text-btn-clean text-sm sm:text-base text-[#111827]" style="font-weight: 400 !important;">ดาวน์โหลดเอกสาร (PDF)</a>
+          <button id="printContractBtn" type="button" class="text-btn-clean text-sm sm:text-base text-[#111827]" style="font-weight: 400 !important;">พิมพ์ / PDF</button>
+        </div>
+      </div>
+
+      <!-- Contract Preview Area (Real Rendered Form Images) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-8">
+          <div id="contractPaper" class="print-only-active"></div>
+        </div>
+        <aside class="no-print lg:col-span-4 space-y-4">
+          <div class="warm-card rounded-3xl p-5 sm:p-6 space-y-3">
+            <h3 class="text-lg sm:text-xl font-bold text-[#14532D]">จุดสำคัญที่ต้องกรอกให้ครบ</h3>
+            <ul id="contractTips" class="space-y-2.5 text-sm sm:text-base text-[#44403C]"></ul>
+          </div>
+          <div class="rounded-3xl p-5 bg-[#FEF3C7] border border-[#F59E0B]/40 text-[#78350F] space-y-1.5">
+            <div class="text-base sm:text-lg font-bold">⚠️ คำชี้แจงสำคัญ</div>
+            <p class="text-sm sm:text-base leading-relaxed">
+              แบบฟอร์มนี้จัดทำตามรูปแบบมาตรฐานกฎหมายแพ่งและพาณิชย์ไทยเพื่อการศึกษาและใช้งานเบื้องต้น สามารถกด <strong>ดาวน์โหลดเอกสาร (PDF)</strong> เพื่อนำไปสั่งพิมพ์หรือใช้งานได้ทันที หากมีวงเงินสูงหรือมีหลักประกันจดทะเบียน (เช่น จำนอง) ควรปรึกษานักกฎหมายก่อนลงนามจริง
+            </p>
+          </div>
+        </aside>
+      </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Pre-Signing Checklist -->
+    <section id="checklist" class="no-print knowledge-section border-b border-[#E5DAC6]/60">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="max-w-2xl space-y-2">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#14532D]">เช็กลิสต์ก่อนเซ็นสัญญาเงินกู้</h2>
+          <p class="text-sm sm:text-base text-[#292524]">ลองติ๊กตรวจสอบทีละข้อก่อนจรดปากกาเซ็นชื่อ ระบบจะบันทึกสถานะไว้ในอุปกรณ์ของคุณอัตโนมัติ</p>
+        </div>
+
+        <!-- Progress Indicator (frameless on background) -->
+        <div class="min-w-[260px] space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-sm sm:text-base font-bold" style="color: #FFFFFF !important; text-shadow: 0 2px 5px rgba(0, 0, 0, 0.72), 0 1px 2px rgba(0, 0, 0, 0.85) !important;">ความพร้อมของคุณ</span>
+            <span id="checklistPercent" class="text-xl font-extrabold text-[#14532D]">0%</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-[#EFE7D8] overflow-hidden">
+            <div id="checklistBar" class="h-full rounded-full bg-gradient-to-r from-[#0D9488] to-[#14532D] transition-all duration-300" style="width: 0%"></div>
+          </div>
+          <div id="checklistStatus" class="text-xs sm:text-sm font-bold text-[#92400E]">ตรวจสอบแล้ว 0 / 12 ข้อ</div>
+          <div class="flex gap-2 pt-1">
+            <button id="resetChecklistBtn" type="button" class="flex-1 px-3 py-1.5 rounded-full bg-[#FBF7F0] border border-[#E5DAC6] text-[#57534E] font-bold text-xs sm:text-sm hover:bg-[#FEE2E2] hover:text-[#991B1B] cursor-pointer transition">ล้างรายการ</button>
+            <button id="checkAllBtn" type="button" class="flex-1 px-3 py-1.5 rounded-full bg-[#ECFDF5] border border-[#0D9488]/30 text-[#14532D] font-bold text-xs sm:text-sm hover:bg-[#D1FAE5] cursor-pointer transition">ติ๊กทั้งหมด</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checklist Groups -->
+      <div id="checklistGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: FAQ -->
+    <section id="faq" class="no-print knowledge-section border-b border-[#E5DAC6]/60">
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-6">
+      <div class="text-center flex flex-col items-center gap-1.5">
+        <span class="block text-[#92400E] font-bold text-xs sm:text-sm">FAQ</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#14532D]">คำถามที่พบบ่อยเกี่ยวกับเงินกู้</h2>
+      </div>
+      <div id="faqList" class="space-y-3"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Real Agencies & Hotlines with Official Logos -->
+    <section id="agencies" class="no-print knowledge-section">
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-6">
+      <div class="text-center flex flex-col items-center gap-1.5">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#14532D]">หน่วยงานทางการที่เกี่ยวข้องโดยตรง</h2>
+        <span class="block text-[#0F766E] font-bold text-xs sm:text-sm">หน่วยงานและสายด่วนช่วยเหลือ</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- BOT -->
+        <a href="https://www.bot.or.th" target="_blank" rel="noopener noreferrer" class="logo-tile rounded-3xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-4">
+            <div class="h-16 flex items-center justify-center p-1">
+              <img src="./assets/logos/bot-logo.svg" alt="โลโก้ธนาคารแห่งประเทศไทย" class="max-h-12 w-auto object-contain" />
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-[#14532D] text-center">ธนาคารแห่งประเทศไทย (ธปท.)</h3>
+              <p class="text-sm sm:text-base text-[#57534E] mt-1">ให้ข้อมูลอัตราดอกเบี้ย สินเชื่อที่อยู่ภายใต้การกำกับดูแล และช่องทางร้องเรียนปัญหาทางการเงิน</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-[#E5DAC6] text-sm sm:text-base font-bold text-[#0F766E]">
+            <span>สายด่วน 1213</span>
+            <span>bot.or.th ↗</span>
+          </div>
+        </a>
+
+        <!-- Ministry of Justice -->
+        <a href="https://www.moj.go.th" target="_blank" rel="noopener noreferrer" class="logo-tile rounded-3xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-4">
+            <div class="h-16 flex items-center justify-center p-1">
+              <img src="./assets/logos/moj-seal.svg" alt="ตราสัญลักษณ์กระทรวงยุติธรรม" class="max-h-12 w-auto object-contain" />
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-[#14532D] text-center">กระทรวงยุติธรรม</h3>
+              <p class="text-sm sm:text-base text-[#57534E] mt-1">ให้คำปรึกษากฎหมายเบื้องต้น ช่วยเหลือประชาชนที่ได้รับความไม่เป็นธรรมจากหนี้นอกระบบและกองทุนยุติธรรม</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-[#E5DAC6] text-sm sm:text-base font-bold text-[#0F766E]">
+            <span>สายด่วน 1111 กด 77</span>
+            <span>moj.go.th ↗</span>
+          </div>
+        </a>
+
+        <!-- Court of Justice -->
+        <a href="https://www.coj.go.th" target="_blank" rel="noopener noreferrer" class="logo-tile rounded-3xl p-6 flex flex-col justify-between gap-4">
+          <div class="space-y-4">
+            <div class="h-16 flex items-center justify-center p-1">
+              <img src="./assets/logos/coj-emblem.png" alt="ตราสัญลักษณ์ศาลยุติธรรม" class="max-h-12 w-auto object-contain" />
+            </div>
+            <div>
+              <h3 class="text-lg sm:text-xl font-bold text-[#14532D] text-center">ศาลยุติธรรม</h3>
+              <p class="text-sm sm:text-base text-[#57534E] mt-1">ศูนย์ไกล่เกลี่ยข้อพิพาท ข้อมูลคดีแพ่ง คดีผู้บริโภค และสิทธิของคู่ความเมื่อเกิดการฟ้องร้องหนี้สิน</p>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-3 border-t border-[#E5DAC6] text-sm sm:text-base font-bold text-[#0F766E]">
+            <span>สอบถามข้อมูลศาล</span>
+            <span>coj.go.th ↗</span>
+          </div>
+        </a>
+      </div>
+      </div>
+    </section>
+    </div><!-- /#seamlessContentZone -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="no-print relative z-20 border-t border-[#E5DAC6] bg-white mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col lg:grid lg:grid-cols-3 items-center gap-6 text-center">
+      <div class="flex items-center justify-center lg:justify-start gap-3 text-left">
+        <img src="./assets/logos/scales-color.png" alt="โลโก้ตราชั่งแห่งความยุติธรรม" class="w-9 h-9 object-contain rounded-lg bg-[#ECFDF5] p-1 border border-[#0D9488]/20 shrink-0" />
+        <div>
+          <div class="text-base sm:text-lg font-bold text-[#14532D]">คู่มือกฎหมายเงินกู้ฉบับประชาชน</div>
+          <div class="text-xs sm:text-sm text-[#57534E]">ข้อมูลความรู้เพื่อการศึกษาเบื้องต้น มิใช่คำปรึกษาทางกฎหมายเฉพาะคดี</div>
+        </div>
+      </div>
+
+      <!-- Visitor Stats Widget (dead-center of footer) -->
+      <div class="warm-card rounded-2xl px-5 py-3 grid grid-cols-3 items-center gap-4 text-center w-full max-w-[400px] mx-auto">
+        <div class="flex flex-col items-center justify-center gap-0.5">
+          <div class="inline-flex items-center justify-center gap-1.5 text-xs text-[#57534E] font-semibold whitespace-nowrap">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0" aria-hidden="true"></span>
+            <span>ผู้ใช้งานปัจจุบัน</span>
+          </div>
+          <div id="statOnline" class="text-lg sm:text-xl font-extrabold text-[#14532D] tabular-nums">1</div>
+        </div>
+        <div class="flex flex-col items-center justify-center gap-0.5 border-x border-[#E5DAC6] px-2">
+          <div class="text-xs text-[#57534E] font-semibold whitespace-nowrap">วันที่ผ่านมา</div>
+          <div id="statYesterday" class="text-lg sm:text-xl font-extrabold text-[#0F766E] tabular-nums">0</div>
+        </div>
+        <div class="flex flex-col items-center justify-center gap-0.5">
+          <div class="text-xs text-[#57534E] font-semibold whitespace-nowrap">ทั้งหมด</div>
+          <div id="statTotal" class="text-lg sm:text-xl font-extrabold text-[#92400E] tabular-nums">1</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center lg:justify-end gap-3 text-xs sm:text-sm text-[#57534E] lg:pr-14">
+        <span>รองรับมือถือ แท็ปเล็ต และคอมพิวเตอร์</span>
+      </div>
+    </div>
+    <!-- Full-width Legal Disclaimer Bar -->
+    <div style="position: relative; z-index: 25; display: block; opacity: 1; visibility: visible; background: linear-gradient(90deg, #244A85 0%, #3A6AB2 50%, #244A85 100%); color: #FFFFFF; padding: 14px 16px; text-align: center; font-size: 14px; line-height: 1.6; border-top: 1px solid rgba(253, 230, 138, 0.34);">
+      <strong style="color:#FDE68A;">ข้อจำกัดความรับผิดชอบ:</strong> เว็บไซต์นี้จัดทำขึ้นเพื่อให้ความรู้พื้นฐานทางกฎหมายแก่ประชาชนเพื่อการศึกษาเท่านั้น มิได้มีเจตนาแทนคำแนะนำทางกฎหมายเฉพาะคดี หากท่านมีข้อพิพาทหรือประสงค์จะนำไปใช้อ้างอิงในทางคดีความ ควรปรึกษานักกฎหมายหรือทนายความผู้เชี่ยวชาญโดยตรง
+    </div>
+  </footer>
+
+  <!-- Article Reader Modal -->
+  <div id="articleModal" class="no-print hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/45 backdrop-blur-xs">
+    <div class="modal-panel bg-[#FBF7F0] border border-[#E5DAC6] rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-4">
+      <div class="flex items-start justify-between gap-4">
+        <span id="modalCat" class="inline-block text-[#0F766E] font-bold text-xs sm:text-sm"></span>
+        <button id="closeModalBtn" type="button" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+      </div>
+      <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
+      <div id="modalLaw" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
+      <div id="modalInfographicWrap" class="hidden space-y-1.5">
+        <a id="modalInfographicLink" href="#" target="_blank" rel="noopener noreferrer" class="block group">
+          <img id="modalInfographic" src="" alt="Infographic สรุปบทความ" class="w-full h-auto rounded-2xl border border-[#E5DAC6] shadow-sm bg-white transition group-hover:shadow-md" />
+        </a>
+        <div class="text-right text-xs text-[#57534E]">คลิกที่ภาพ Infographic เพื่อเปิดดูขนาดเต็ม ↗</div>
+      </div>
+      <div id="modalBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
+      <div class="pt-3 border-t border-[#E5DAC6] flex flex-wrap items-center justify-between gap-3">
+        <button id="openDekaBtn" type="button" class="text-btn-clean text-sm sm:text-base font-medium text-[#92400E] cursor-pointer">⚖️ อ่านคำพิพากษาฎีกา (แบบย่อ)</button>
+        <button id="closeModalFooterBtn" type="button" class="px-6 py-2 rounded-full bg-[#14532D] text-white font-normal text-sm sm:text-base cursor-pointer hover:bg-[#166534] transition" style="background-image: none !important; font-weight: 400 !important;">ปิดหน้าต่าง</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Solid Deka (Supreme Court Judgment) Summary Modal -->
+  <div id="dekaModal" class="no-print hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/55 backdrop-blur-xs">
+    <div class="modal-panel rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-4">
+      <div class="flex items-start justify-between gap-4">
+        <span class="inline-block text-[#92400E] font-bold text-xs sm:text-sm">⚖️ คำพิพากษาศาลฎีกา (ฉบับย่อ)</span>
+        <button id="closeDekaBtn" type="button" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+      </div>
+      <h3 id="dekaCaseTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
+      <div id="dekaPrinciple" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
+      <div id="dekaBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
+      <div id="dekaSource" class="text-xs sm:text-sm text-[#57534E] pt-2 border-t border-dashed border-[#E5DAC6]"></div>
+      <div class="pt-3 border-t border-[#E5DAC6] flex justify-end">
+        <button id="closeDekaFooterBtn" type="button" class="px-6 py-2 rounded-full bg-[#14532D] text-white font-bold text-sm sm:text-base cursor-pointer hover:bg-[#166534] transition">ปิดหน้าต่างฎีกา</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Floating Button -->
+  <button
+    id="backToTopBtn"
+    type="button"
+    aria-label="กลับขึ้นด้านบน"
+    title="กลับขึ้นด้านบน"
+    class="no-print fixed bottom-14 right-5 z-40 w-11 h-11 rounded-full bg-[#14532D] text-white border border-white/20 shadow-lg flex items-center justify-center text-lg font-bold cursor-pointer hover:bg-[#166534]"
+  >↑</button>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="no-print fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-[#14532D] text-white font-bold text-sm sm:text-base shadow-xl opacity-0 pointer-events-none transition-all duration-300"></div>
+
+  <script>
+    const ARTICLES = [
+      {
+        id: 1,
+        category: "สัญญากู้ยืม",
+        law: "ป.พ.พ. มาตรา 653",
+        title: "กู้เงินเกิน 2,000 บาท ต้องมีหลักฐานอะไรจึงฟ้องได้?",
+        summary: "กฎหมายกำหนดให้ต้องมีหลักฐานเป็นหนังสือลงลายมือชื่อผู้กู้เป็นสำคัญ จึงจะสามารถฟ้องร้องบังคับคดีต่อศาลได้",
+        readTime: "อ่าน 3 นาที",
+        accent: "from-[#ECFDF5] to-[#D1FAE5]",
+        badgeColor: "bg-[#ECFDF5] text-[#0F766E] border-[#0D9488]/25",
+        details: [
+          "ตามประมวลกฎหมายแพ่งและพาณิชย์ (ป.พ.พ.) มาตรา 653 วรรคหนึ่ง การกู้ยืมเงินกว่า 2,000 บาทขึ้นไป ถ้ามิได้มีหลักฐานแห่งการกู้ยืมเป็นหนังสืออย่างใดอย่างหนึ่งลงลายมือชื่อผู้ยืมเป็นสำคัญ จะฟ้องร้องให้บังคับคดีไม่ได้",
+          "หลักฐานไม่จำเป็นต้องอยู่ในรูปแบบกระดาษ 'สัญญากู้ยืมเงิน' ทางการเสมอไป อาจเป็นข้อความแชทออนไลน์ (LINE, Messenger) ที่ระบุชัดว่าใครกู้ใคร จำนวนเงินเท่าไร และมีการยืนยันจากบัญชีของผู้กู้ ประกอบสลิปการโอนเงินจริง",
+          "ข้อควรระวังสำหรับผู้ให้กู้: ควรบันทึกหลักฐานการส่งมอบเงินเสมอ และอย่าเซ็นกระดาษเปล่าให้ใครถือไว้โดยไม่ระบุจำนวนเงิน"
+        ]
+      },
+      {
+        id: 2,
+        category: "ดอกเบี้ย",
+        law: "ป.พ.พ. มาตรา 654 และ พ.ร.บ. ห้ามเรียกดอกเบี้ยเกินอัตรา พ.ศ. 2560",
+        title: "เพดานดอกเบี้ยเงินกู้ตามกฎหมายไทยคิดได้ไม่เกินเท่าไร?",
+        summary: "บุคคลทั่วไปคิดดอกเบี้ยได้ไม่เกินร้อยละ 15 ต่อปี หากเรียกเกินถือเป็นความผิดอาญาและข้อตกลงส่วนดอกเบี้ยตกเป็นโมฆะ",
+        readTime: "อ่าน 4 นาที",
+        accent: "from-[#FEF3C7] to-[#FDE68A]",
+        badgeColor: "bg-[#FEF3C7] text-[#92400E] border-[#F59E0B]/35",
+        details: [
+          "สำหรับการกู้ยืมเงินระหว่างบุคคลทั่วไป กฎหมายกำหนดให้เรียกดอกเบี้ยได้ไม่เกินร้อยละ 15 ต่อปี (เทียบเท่าร้อยละ 1.25 ต่อเดือน)",
+          "หากเจ้าหนี้เรียกดอกเบี้ยเกินอัตราที่กฎหมายกำหนด นอกจากจะมีความผิดทางอาญาตาม พ.ร.บ. ห้ามเรียกดอกเบี้ยเกินอัตรา พ.ศ. 2560 (โทษจำคุกไม่เกิน 2 ปี หรือปรับไม่เกิน 200,000 บาท หรือทั้งจำทั้งปรับ) แล้ว ในทางแพ่งข้อตกลงเรื่องดอกเบี้ยจะตกเป็นโมฆะทั้งหมด คงเหลือเฉพาะเงินต้นที่ต้องชำระ",
+          "ส่วนสถาบันการเงินหรือผู้ให้บริการสินเชื่อที่อยู่ภายใต้การกำกับของธนาคารแห่งประเทศไทย จะมีเพดานดอกเบี้ยเฉพาะตามประเภทสินเชื่อ เช่น สินเชื่อส่วนบุคคล บัตรเครดิต นาโนไฟแนนซ์ หรือพิโกไฟแนนซ์"
+        ]
+      },
+      {
+        id: 3,
+        category: "การทวงหนี้",
+        law: "พ.ร.บ. การทวงถามหนี้ พ.ศ. 2558",
+        title: "สิทธิของลูกหนี้เมื่อถูกทวงถามหนี้ และข้อห้ามของเจ้าหนี้",
+        summary: "เจ้าหนี้ห้ามข่มขู่ ใช้ความรุนแรง หรือประจานลูกหนี้ และติดต่อทวงถามได้เฉพาะวันและเวลาที่กฎหมายกำหนดเท่านั้น",
+        readTime: "อ่าน 3 นาที",
+        accent: "from-[#E0F2FE] to-[#BAE6FD]",
+        badgeColor: "bg-[#E0F2FE] text-[#0369A1] border-[#0284C7]/25",
+        details: [
+          "ผู้ทวงถามหนี้สามารถติดต่อลูกหนี้ได้ในวันจันทร์–ศุกร์ เวลา 08.00–20.00 น. และวันหยุดราชการ เวลา 08.00–18.00 น. และติดต่อได้ไม่เกินวันละ 1 ครั้ง",
+          "ห้ามข่มขู่ ใช้ความรุนแรง ดูหมิ่น ใช้ถ้อยคำหยาบคาย หรือเปิดเผยความเป็นหนี้ของลูกหนี้ให้บุคคลอื่นทราบ (เช่น โพสต์ประจานบนโซเชียล หรือโทรทวงกับญาติ/ที่ทำงานที่ไม่ใช่ผู้ค้ำประกัน)",
+          "หากถูกละเมิดสิทธิ ให้เก็บหลักฐานภาพหน้าจอ คลิปเสียง และประวัติการโทร แล้วแจ้งความหรือร้องเรียนผ่านหน่วยงานที่เกี่ยวข้องได้ทันที"
+        ]
+      },
+      {
+        id: 4,
+        category: "หลักประกันและค้ำประกัน",
+        law: "ป.พ.พ. มาตรา 680–686",
+        title: "คนค้ำประกันต้องรู้อะไรบ้างก่อนจรดปากกาเซ็นชื่อ",
+        summary: "สัญญาค้ำประกันต้องทำเป็นหนังสือและระบุรายละเอียดหนี้ชัดเจน ข้อตกลงที่ให้ผู้ค้ำรับผิดแบบลูกหนี้ร่วมมักตกเป็นโมฆะ",
+        readTime: "อ่าน 5 นาที",
+        accent: "from-[#ECFDF5] to-[#CCFBF1]",
+        badgeColor: "bg-[#CCFBF1] text-[#0F766E] border-[#0D9488]/25",
+        details: [
+          "กฎหมายแก้ไขเพิ่มเติมคุ้มครองผู้ค้ำประกันมากขึ้น โดยสัญญาค้ำประกันต้องระบุหนี้ที่ค้ำประกันให้ชัดเจน ทั้งวงเงิน ระยะเวลา และลักษณะของหนี้",
+          "เมื่อลูกหนี้ผิดนัด เจ้าหนี้ต้องมีหนังสือบอกกล่าวไปยังผู้ค้ำประกันภายใน 60 วัน นับแต่วันที่ลูกหนี้ผิดนัด หากไม่บอกกล่าวภายในกำหนด ผู้ค้ำประกันจะหลุดพ้นจากความรับผิดในดอกเบี้ยและค่าสินไหมทดแทนที่เกิดขึ้นภายหลัง",
+          "ก่อนเซ็นค้ำประกัน ควรขอสำเนาสัญญาเก็บไว้ทุกครั้ง และตรวจสอบให้แน่ใจว่าไม่มีการเว้นช่องว่างไว้เติมตัวเลขภายหลัง"
+        ]
+      },
+      {
+        id: 5,
+        category: "หลักประกันและค้ำประกัน",
+        law: "ป.พ.พ. มาตรา 702–769",
+        title: "ความต่างระหว่าง 'จำนอง' กับ 'จำนำ' แบบเข้าใจง่าย",
+        summary: "จำนองมักใช้กับอสังหาริมทรัพย์และต้องจดทะเบียนต่อพนักงานเจ้าหน้าที่ ส่วนจำนำใช้สังหาริมทรัพย์และต้องส่งมอบทรัพย์ให้เจ้าหนี้ถือไว้",
+        readTime: "อ่าน 4 นาที",
+        accent: "from-[#FFEDD5] to-[#FED7AA]",
+        badgeColor: "bg-[#FFEDD5] text-[#9A3412] border-[#EA580C]/25",
+        details: [
+          "การจำนอง (Mortgage): ใช้กับทรัพย์สินประเภทอสังหาริมทรัพย์ เช่น ที่ดิน บ้าน คอนโด (หรือสังหาริมทรัพย์ชนิดพิเศษที่มีทะเบียน) ผู้จำนองไม่ต้องส่งมอบทรัพย์ให้เจ้าหนี้ แต่ต้องทำเป็นหนังสือและจดทะเบียนต่อพนักงานเจ้าหน้าที่ มิฉะนั้นเป็นโมฆะ",
+          "การจำนำ (Pledge): ใช้กับสังหาริมทรัพย์ทั่วไป เช่น ทองรูปพรรณ นาฬิกา อุปกรณ์อิเล็กทรอนิกส์ โดยต้องส่งมอบทรัพย์สินที่จำนำให้แก่ผู้รับจำนำเก็บรักษาไว้",
+          "การนำโฉนดที่ดินไปวางไว้เฉย ๆ โดยไม่จดทะเบียนจำนอง ไม่ถือเป็นการจำนองตามกฎหมาย แต่เจ้าหนี้มักใช้เป็นหลักฐานกดดันหรือฟ้องตามสัญญากู้"
+        ]
+      },
+      {
+        id: 6,
+        category: "อายุความและการชำระหนี้",
+        law: "ป.พ.พ. มาตรา 193/30, 193/33 และ 653 วรรคสอง",
+        title: "จ่ายหนี้แล้วต้องเก็บหลักฐานอะไร และคดีกู้ยืมมีอายุความกี่ปี?",
+        summary: "การนำสืบการใช้เงินคืนต้องมีหลักฐานเป็นหนังสือลงลายมือชื่อผู้ให้กู้ หรือเวนคืน/ขีดฆ่าเอกสารสัญญากู้ เพื่อป้องกันการถูกทวงซ้ำ",
+        readTime: "อ่าน 3 นาที",
+        accent: "from-[#F3E8FF] to-[#E9D5FF]",
+        badgeColor: "bg-[#F3E8FF] text-[#6B21A8] border-[#9333EA]/25",
+        details: [
+          "เมื่อชำระหนี้เงินกู้เกิน 2,000 บาทแล้ว กฎหมายกำหนดให้ต้องมีหลักฐานการชำระเงินเป็นหนังสือลงลายมือชื่อผู้ให้กู้ (เช่น ใบเสร็จรับเงิน) หรือมีการเวนคืนสัญญากู้ หรือขีดฆ่า/แทงเพิกถอนในสัญญากู้ มิฉะนั้นจะนำสืบว่าจ่ายคืนแล้วได้ยาก",
+          "หากโอนเงินคืนผ่านธนาคาร ควรเก็บสลิปการโอนและระบุหมายเหตุให้ชัด เช่น 'ชำระคืนเงินกู้งวดที่...' หรือ 'ชำระหนี้ครบถ้วนตามสัญญาลงวันที่...'",
+          "อายุความฟ้องคดีเงินกู้: กรณีกู้ทั่วไปที่ชำระครั้งเดียวหรือไม่มีกำหนดผ่อนเป็นงวดมักมีอายุความ 10 ปี แต่หากตกลงผ่อนส่งต้นเงินคืนเป็นงวด ๆ มีอายุความ 5 ปี"
+        ]
+      }
+    ];
+
+    const CONTRACTS = [
+      {
+        id: "loan",
+        label: "สัญญากู้ยืมเงินทั่วไป",
+        pdf: "./assets/forms/real/loan_united.pdf",
+        filename: "สัญญากู้ยืมเงินทั่วไป_ไม่มีหลักประกัน.pdf",
+        sourceLabel: "United Group Thailand",
+        sourceUrl: "https://unitedgroupthailand.com/wp-content/uploads/2021/08/%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%A2%E0%B8%B7%E0%B8%A1%E0%B9%80%E0%B8%87%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%84%E0%B8%9B-%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%81%E0%B8%B1%E0%B8%99.pdf",
+        tips: [
+          "ระบุวันเดือนปี และสถานที่ทำสัญญาให้ชัดเจน",
+          "กรอกชื่อ-นามสกุล เลขบัตรประชาชน และที่อยู่จริงของทั้งผู้กู้และผู้ให้กู้",
+          "ระบุจำนวนเงินกู้ทั้งตัวเลขและตัวอักษร เพื่อป้องกันการแก้ไขภายหลัง",
+          "ตรวจสอบอัตราดอกเบี้ยไม่ให้เกินร้อยละ 15 ต่อปี (กรณีบุคคลทั่วไป)",
+          "ปิดอากรแสตมป์ในอัตราร้อยละ 0.05 ของวงเงินกู้ (สูงสุดไม่เกิน 10,000 บาท)",
+          "ทำสัญญา 2 ฉบับข้อความตรงกัน เก็บไว้ฝ่ายละ 1 ฉบับพร้อมลงลายมือชื่อพยาน"
+        ]
+      },
+      {
+        id: "guarantee",
+        label: "สัญญาค้ำประกัน",
+        pdf: "./assets/forms/real/guar_opsmoac.pdf",
+        filename: "สัญญาค้ำประกันการยืมเงิน.pdf",
+        sourceLabel: "สำนักงานปลัดกระทรวงเกษตรและสหกรณ์",
+        sourceUrl: "https://www.opsmoac.go.th/dwl-files-391991791864",
+        tips: [
+          "ระบุให้ชัดว่าค้ำประกันหนี้ของใคร และตามสัญญากู้ฉบับลงวันที่เท่าไร",
+          "กำหนดวงเงินสูงสุดที่ผู้ค้ำประกันต้องรับผิดชอบให้แน่นอน",
+          "หลีกเลี่ยงการลงนามในสัญญาที่ให้ผู้ค้ำรับผิดแบบ 'ลูกหนี้ร่วม' เกินความจำเป็น",
+          "เจ้าหนี้ต้องมีหนังสือบอกกล่าวผู้ค้ำภายใน 60 วันนับแต่วันที่ลูกหนี้ผิดนัด",
+          "ผู้ค้ำประกันควรเก็บสำเนาสัญญาค้ำประกันและสัญญากู้ไว้ด้วยเสมอ"
+        ]
+      },
+      {
+        id: "ack",
+        label: "หนังสือรับสภาพหนี้",
+        pdf: "./assets/forms/real/debt-ack-user.pdf",
+        filename: "หนังสือรับสภาพหนี้.pdf",
+        sourceLabel: "เอกสารตัวอย่างที่แนบไว้",
+        sourceUrl: "./assets/forms/real/debt-ack-user.pdf",
+        tips: [
+          "ใช้เมื่อต้องการยืนยันยอดหนี้คงค้างที่ชัดเจนและกำหนดตารางชำระใหม่",
+          "การทำหนังสือรับสภาพหนี้ทำให้อายุความสะดุดหยุดลงและเริ่มนับใหม่",
+          "ตรวจสอบยอดหนี้คงค้างจริงโดยหักยอดที่เคยชำระไปแล้วออกให้ถูกต้องก่อนเซ็น",
+          "ควรมีพยานลงนามฝ่ายละ 1 คนและเก็บสำเนาไว้คนละ 1 ฉบับ"
+        ]
+      }
+    ];
+
+    const CHECKLIST_GROUPS = [
+      {
+        title: "1. ตรวจสอบตัวตนและคู่สัญญา",
+        color: "border-t-4 border-t-[#14532D]",
+        items: [
+          { id: "c1", text: "ตรวจสอบชื่อ-นามสกุล เลขบัตรประชาชน และที่อยู่จริงของคู่สัญญาตรงกับเอกสารราชการ" },
+          { id: "c2", text: "ไม่มีการเว้นช่องว่างสำคัญในสัญญาให้ใครนำกลับไปเติมตัวเลขหรือเงื่อนไขภายหลัง" },
+          { id: "c3", text: "ระบุวัน เดือน ปี และสถานที่ทำสัญญาไว้ครบถ้วน" }
+        ]
+      },
+      {
+        title: "2. ตรวจสอบวงเงินและดอกเบี้ย",
+        color: "border-t-4 border-t-[#D97706]",
+        items: [
+          { id: "c4", text: "ยอดเงินกู้ตรงกันทั้งตัวเลขและตัวอักษร และตรงกับจำนวนเงินที่รับจริง" },
+          { id: "c5", text: "อัตราดอกเบี้ยไม่เกินที่กฎหมายกำหนด (บุคคลทั่วไปไม่เกิน 15% ต่อปี)" },
+          { id: "c6", text: "เข้าใจชัดเรื่องกำหนดชำระ ค่าปรับล่าช้า และค่าธรรมเนียมต่าง&nbsp;ๆ" }
+        ]
+      },
+      {
+        title: "3. ตรวจสอบหลักประกันและผู้ค้ำ",
+        color: "border-t-4 border-t-[#0D9488]",
+        items: [
+          { id: "c7", text: "กรณีมีผู้ค้ำประกัน ระบุวงเงินความรับผิดและหนี้ที่ค้ำประกันชัดเจน" },
+          { id: "c8", text: "กรณีจำนองอสังหาริมทรัพย์ เตรียมจดทะเบียนต่อพนักงานเจ้าหน้าที่อย่างถูกต้อง" },
+          { id: "c9", text: "ไม่เซ็นมอบอำนาจลอยหรือโอนกรรมสิทธิ์ทรัพย์สินแทนการกู้ยืมโดยไม่เข้าใจผลทางกฎหมาย" }
+        ]
+      },
+      {
+        title: "4. หลักฐานการรับ-จ่ายเงิน",
+        color: "border-t-4 border-t-[#C2410C]",
+        items: [
+          { id: "c10", text: "มีหลักฐานการส่งมอบเงินจริง (เช่น สลิปโอนเงินพร้อมชื่อบัญชีคู่สัญญา)" },
+          { id: "c11", text: "ทำสัญญา 2 ฉบับข้อความตรงกัน และได้รับคู่ฉบับหรือสำเนาที่ลงนามแล้วเก็บไว้กับตัว" },
+          { id: "c12", text: "ตกลงวิธีออกใบเสร็จรับเงินหรือหลักฐานทุกครั้งที่มีการผ่อนชำระคืน" }
+        ]
+      }
+    ];
+
+    const FAQS = [
+      {
+        q: "ยืมเงินเพื่อนทางแชท LINE หรือ Messenger ไม่มีสัญญากระดาษ ฟ้องศาลได้ไหม?",
+        a: "ฟ้องได้ หากมีองค์ประกอบครบถ้วนตาม ป.พ.พ. มาตรา 653 และ พ.ร.บ.ว่าด้วยธุรกรรมทางอิเล็กทรอนิกส์ พ.ศ. 2544 (มาตรา 7–9) ได้แก่ (1) ข้อความสนทนาที่ระบุชัดเจนว่าเป็นการ “ขอยืมเงิน/ให้ยืมเงิน” และจำนวนเงินเท่าไร (2) ข้อความตอบรับหรือยอมรับจากบัญชีผู้ใช้ของผู้กู้ซึ่งถือเสมือนลงลายมือชื่ออิเล็กทรอนิกส์ และ (3) หลักฐานการส่งมอบเงินจริง เช่น สลิปโอนเงินเข้าบัญชีผู้กู้ ทั้งนี้ ตามแนวคำพิพากษาศาลฎีกาที่ 2162/2567 และ 3622/2568 หากมีเพียงสลิปโอนเงินกับข้อความหรือสติกเกอร์ “ขอบคุณครับ” โดยไม่มีข้อความอื่นที่ระบุชัดว่าเป็นการกู้ยืม จะไม่ถือเป็นหลักฐานการกู้ยืมและฟ้องร้องบังคับคดีไม่ได้"
+      },
+      {
+        q: "หากสัญญากู้ไม่ระบุอัตราดอกเบี้ยไว้ ต้องคิดดอกเบี้ยเท่าไร?",
+        a: "ตาม พ.ร.ก.แก้ไขเพิ่มเติมประมวลกฎหมายแพ่งและพาณิชย์ พ.ศ. 2564 (บังคับใช้ตั้งแต่วันที่ 11 เมษายน 2564) แบ่งเป็น 3 กรณีสำคัญ คือ (1) กรณีตกลงให้คิดดอกเบี้ยแต่ไม่ได้กำหนดอัตราไว้ ตามมาตรา 7 ให้คิดในอัตราร้อยละ 3 ต่อปี (อาจปรับเปลี่ยนได้โดยพระราชกฤษฎีกา) (2) กรณีลูกหนี้ผิดนัดชำระหนี้เงิน ตามมาตรา 224 ให้คิดดอกเบี้ยผิดนัดในอัตราตามมาตรา 7 บวกเพิ่มร้อยละ 2 รวมเป็นร้อยละ 5 ต่อปี และ (3) กรณีผ่อนชำระเป็นงวด ตามมาตรา 224/1 เจ้าหนี้คิดดอกเบี้ยผิดนัดได้เฉพาะจากต้นเงินของงวดที่ผิดนัดเท่านั้น ข้อตกลงที่ขัดตกเป็นโมฆะ (หมายเหตุ: หากหนี้ถึงกำหนดหรือผิดนัดก่อน 11 เมษายน 2564 ให้ใช้อัตราเดิมร้อยละ 7.5 ต่อปี)"
+      },
+      {
+        q: "เจ้าหนี้คิดดอกเบี้ยเกินร้อยละ 15 ต่อปี ลูกหนี้ต้องจ่ายดอกเบี้ยนั้นไหม?",
+        a: "ไม่ต้องจ่ายดอกเบี้ยที่เรียกเกินอัตราครับ เพราะการเรียกดอกเบี้ยเกินร้อยละ 15 ต่อปีสำหรับบุคคลทั่วไป ฝ่าฝืนทั้ง ป.พ.พ. มาตรา 654 และ พ.ร.บ.ห้ามเรียกดอกเบี้ยเกินอัตรา พ.ศ. 2560 (มีโทษอาญาจำคุกไม่เกิน 2 ปี หรือปรับไม่เกิน 200,000 บาท หรือทั้งจำทั้งปรับ) และตามแนวคำพิพากษาศาลฎีกาที่ประชุมใหญ่ที่ 5376/2560 ส่งผลให้ข้อตกลงเรื่องดอกเบี้ยตกเป็นโมฆะทั้งหมด ไม่ใช่แค่ลดลงเหลือร้อยละ 15 รวมถึงเงินที่ลูกหนี้เคยจ่ายเป็นดอกเบี้ยเกินอัตราไปแล้ว ต้องนำไปหักออกจากยอดเงินต้นทั้งหมด คงเหลือเฉพาะเงินต้นที่ค้างชำระจริงและดอกเบี้ยผิดนัดตามกฎหมายนับแต่วันที่ลูกหนี้ผิดนัดเท่านั้น"
+      },
+      {
+        q: "ถูกเจ้าหนี้โพสต์ประจานรูปและชื่อบน Facebook/TikTok ทำอย่างไรได้บ้าง?",
+        a: "ลูกหนี้ที่ค้างชำระหนี้ยังคงได้รับความคุ้มครองตามกฎหมาย เจ้าหนี้ไม่มีสิทธิโพสต์ประจานต่อบุคคลที่สาม การกระทำดังกล่าวอาจผิดทั้ง พ.ร.บ.การทวงถามหนี้ พ.ศ. 2558 มาตรา 11 (กรณีเป็นเจ้าหนี้ผู้ให้สินเชื่อ/เจ้าหนี้นอกระบบ) และความผิดฐานหมิ่นประมาทโดยการโฆษณาตามประมวลกฎหมายอาญา มาตรา 328 (มีโทษจำคุกไม่เกิน 2 ปี และปรับไม่เกิน 200,000 บาท ซึ่งใช้บังคับกับบุคคลทั่วไปด้วย แม้จะลบโพสต์ภายหลังความผิดก็สำเร็จแล้ว) แนวทางดำเนินการคือ เก็บหลักฐานภาพหน้าจอที่เห็นชื่อบัญชี โพสต์ วันที่ และลิงก์โพสต์ทันที จากนั้นแจ้งความต่อพนักงานสอบสวน หรือร้องเรียนได้ที่ศูนย์ดำรงธรรมและสายด่วนกระทรวงยุติธรรม 1111 กด 77"
+      },
+      {
+        q: "กู้เงินมาแล้วเจ้าหนี้โทรทวงวันละหลายรอบหรือโทรตอนกลางคืน ผิดกฎหมายไหม?",
+        a: "ผิดกฎหมายครับหากเป็นผู้ให้สินเชื่อในระบบ เจ้าหนี้นอกระบบ หรือบริษัทติดตามทวงถามหนี้ ตาม พ.ร.บ.การทวงถามหนี้ พ.ศ. 2558 มาตรา 9 กำหนดให้ติดต่อลูกหนี้ได้ไม่เกินวันละ 1 ครั้ง (นับเมื่อลูกหนี้ได้รับทราบข้อความหรือได้พูดคุยชัดเจนแล้ว หากโทรไม่รับหรือส่งข้อความที่ยังไม่เปิดอ่านยังไม่นับ) และติดต่อได้เฉพาะวันจันทร์–ศุกร์ เวลา 08.00–20.00 น. และวันหยุดราชการ เวลา 08.00–18.00 น. หากฝ่าฝืนมีโทษปรับทางปกครองสูงสุดไม่เกิน 100,000 บาท และหากข่มขู่ใช้ความรุนแรงมีโทษอาญาจำคุกไม่เกิน 5 ปี หรือปรับไม่เกิน 500,000 บาท หรือทั้งจำทั้งปรับ (ข้อสังเกต: กรณีบุคคลทั่วไป เช่น เพื่อนให้เพื่อนยืมเงินส่วนตัวโดยไม่ประกอบธุรกิจ ไม่อยู่ภายใต้ พ.ร.บ. ฉบับนี้ แต่ยังคงผิดกฎหมายอาญาได้หากข่มขู่หรือหมิ่นประมาท)"
+      },
+      {
+        q: "เซ็นกระดาษเปล่าให้เจ้าหนี้ไว้ แล้วเจ้าหนี้ไปกรอกยอดเงินสูงกว่าความจริง ต้องทำอย่างไร?",
+        a: "การที่เจ้าหนี้กรอกจำนวนเงินหรือข้อความเกินกว่าที่ตกลงกันจริงในกระดาษเปล่าที่มีลายมือชื่อลูกหนี้ อาจเข้าข่ายความผิดอาญาฐานปลอมเอกสารสิทธิและใช้เอกสารสิทธิปลอมตามประมวลกฎหมายอาญา มาตรา 264, 265 และ 268 (มีโทษจำคุกและปรับ) แนวทางแก้ไขคือ รีบรวบรวมหลักฐานแสดงยอดเงินที่รับจริงทั้งหมด เช่น สลิปโอนเงิน รายการเดินบัญชี แชทสนทนา และพยานบุคคล เพื่อนำไปแจ้งความดำเนินคดีฐานปลอมเอกสารสิทธิ และหากถูกฟ้องเป็นคดีแพ่งให้ยื่นคำให้การต่อสู้เรื่องยอดหนี้ที่แท้จริงต่อศาล ทั้งนี้ เพื่อป้องกันปัญหา ไม่ควรลงลายมือชื่อในกระดาษเปล่าหรือสัญญาที่เว้นช่องว่างตัวเลขไว้โดยเด็ดขาด"
+      }
+    ];
+
+    const CATEGORIES = ["ทั้งหมด", "สัญญากู้ยืม", "ดอกเบี้ย", "การทวงหนี้", "หลักประกันและค้ำประกัน", "อายุความและการชำระหนี้"];
+    const STORAGE_KEY = "thai_loan_guide_checklist_v1";
+
+    let state = {
+      category: "ทั้งหมด",
+      search: "",
+      contractId: "loan",
+      openFaq: 0,
+      checked: loadChecked()
+    };
+
+    function loadChecked() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      } catch {
+        return {};
+      }
+    }
+
+    function saveChecked() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.checked));
+      } catch {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("opacity-0", "pointer-events-none");
+      el.classList.add("opacity-100");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => {
+        el.classList.add("opacity-0", "pointer-events-none");
+        el.classList.remove("opacity-100");
+      }, 2400);
+    }
+
+    function renderCategories() {
+      const bar = document.getElementById("categoryBar");
+      bar.innerHTML = CATEGORIES.map(cat => {
+        const active = state.category === cat;
+        return `
+          <button
+            type="button"
+            data-cat="${cat}"
+            class="text-btn-clean text-sm sm:text-base ${active ? "is-active-text" : ""}"
+          >${cat}</button>
+        `;
+      }).join("");
+
+      bar.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.cat;
+          renderCategories();
+          renderArticles();
+        });
+      });
+    }
+
+    function renderArticles() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = ARTICLES.filter(a => {
+        const matchCat = state.category === "ทั้งหมด" || a.category === state.category;
+        const matchQ = !q
+          || a.title.toLowerCase().includes(q)
+          || a.summary.toLowerCase().includes(q)
+          || a.law.toLowerCase().includes(q)
+          || a.category.toLowerCase().includes(q)
+          || a.details.some(d => d.toLowerCase().includes(q));
+        return matchCat && matchQ;
+      });
+
+      document.getElementById("articleCountLabel").textContent = `แสดง ${filtered.length} บทความ`;
+      const grid = document.getElementById("articlesGrid");
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full warm-card rounded-3xl p-10 text-center space-y-2">
+            <div class="text-xl font-bold text-[#14532D]">ไม่พบบทความที่ตรงกับคำค้นหา</div>
+            <p class="text-sm sm:text-base text-[#57534E]">ลองเปลี่ยนคำค้น หรือกด "ล้างคำค้น" เพื่อแสดงบทความทั้งหมด</p>
+          </div>
+        `;
+        return;
+      }
+
+      const CARD_PATTERNS = {
+        1: "--card-tint: rgba(16,185,129,0.16); --card-tint-2: rgba(20,83,45,0.08); --card-ring: rgba(16,185,129,0.10); --card-stripe: rgba(16,185,129,0.09);",
+        2: "--card-tint: rgba(245,158,11,0.18); --card-tint-2: rgba(217,119,6,0.08); --card-ring: rgba(245,158,11,0.12); --card-stripe: rgba(217,119,6,0.09);",
+        3: "--card-tint: rgba(14,165,233,0.16); --card-tint-2: rgba(2,132,199,0.07); --card-ring: rgba(14,165,233,0.11); --card-stripe: rgba(2,132,199,0.08);",
+        4: "--card-tint: rgba(13,148,136,0.17); --card-tint-2: rgba(15,118,110,0.08); --card-ring: rgba(13,148,136,0.11); --card-stripe: rgba(13,148,136,0.09);",
+        5: "--card-tint: rgba(234,88,12,0.14); --card-tint-2: rgba(245,158,11,0.09); --card-ring: rgba(234,88,12,0.10); --card-stripe: rgba(234,88,12,0.08);",
+        6: "--card-tint: rgba(147,51,234,0.12); --card-tint-2: rgba(168,85,247,0.07); --card-ring: rgba(147,51,234,0.09); --card-stripe: rgba(147,51,234,0.07);"
+      };
+
+      grid.innerHTML = filtered.map(a => `
+        <article class="warm-card warm-card-hover article-card-patterned rounded-3xl overflow-hidden flex flex-col justify-between cursor-pointer" data-article-id="${a.id}">
+          <div class="relative z-10 p-6 flex flex-col justify-between flex-1 gap-4">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs sm:text-sm font-bold text-[#0F766E]">${a.category}</span>
+                <span class="text-xs sm:text-sm text-[#78716C] font-semibold">${a.readTime}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-[#14532D]">${a.title}</h3>
+              <p class="text-sm sm:text-base text-[#44403C] leading-relaxed">${a.summary}</p>
+            </div>
+            <div class="pt-3 border-t border-dashed border-[#E5DAC6] flex items-center justify-between gap-2 text-xs sm:text-sm font-bold">
+              <span class="text-[#92400E] truncate">${a.law}</span>
+              <span class="split-cta shrink-0">
+                <span class="split-cta-label">อ่านเต็ม</span>
+                <span class="split-cta-arrow"><span>→</span></span>
+              </span>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      grid.querySelectorAll("article").forEach(card => {
+        card.addEventListener("click", () => {
+          const item = ARTICLES.find(x => x.id === Number(card.dataset.articleId));
+          if (item) openArticleModal(item);
+        });
+      });
+    }
+
+    const DEKA_CASES = {
+      1: {
+        title: "คำพิพากษาศาลฎีกาที่ 2162/2567 และ 3622/2568",
+        principle: "ประเด็น: โอนเงินมีสลิป แต่แชทไลน์มีเพียงสติกเกอร์ “ขอบคุณครับ” ฟ้องกู้ยืมได้หรือไม่?",
+        paragraphs: [
+          "ศาลฎีกาวินิจฉัยวางแนวว่า การกู้ยืมเงินเกินกว่า 2,000 บาท ต้องมีหลักฐานแห่งการกู้ยืมเป็นหนังสือลงลายมือชื่อผู้ยืมเป็นสำคัญตาม ป.พ.พ. มาตรา 653 แม้จะมีการโอนเงินจริงและมีสลิปการโอน แต่หากข้อความแชทมีเพียงการส่งสติกเกอร์หรือคำว่า “ขอบคุณครับ” โดยไม่มีข้อความอื่นที่ระบุชัดว่าเป็นการกู้ยืมเงิน ย่อมไม่ถือเป็นหลักฐานแห่งการกู้ยืม จึงไม่สามารถฟ้องร้องบังคับคดีได้",
+          "ในทางกลับกัน หากในแชทสนทนามีข้อความระบุชัดเจนว่าฝ่ายหนึ่งขอยืมเงินและอีกฝ่ายพิมพ์ตอบตกลงหรือยอมรับว่าเป็นหนี้เงินยืม ย่อมถือเป็นหลักฐานเป็นหนังสือและลายมือชื่ออิเล็กทรอนิกส์ที่สามารถนำมาฟ้องคดีได้ตาม พ.ร.บ.ว่าด้วยธุรกรรมทางอิเล็กทรอนิกส์ พ.ศ. 2544"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก ThaiLawOnline และ PeesiriLaw",
+        sourceUrl: "https://www.thailawonline.com/"
+      },
+      2: {
+        title: "คำพิพากษาศาลฎีกาที่ 5376/2560 (ประชุมใหญ่) และ 2131/2560",
+        principle: "ประเด็น: การคิดดอกเบี้ยเกินร้อยละ 15 ต่อปี ส่งผลให้ข้อตกลงดอกเบี้ยเป็นโมฆะและต้องหักต้นเงิน",
+        paragraphs: [
+          "ศาลฎีกาโดยมติที่ประชุมใหญ่วินิจฉัยว่า การเรียกดอกเบี้ยเกินกว่าร้อยละ 15 ต่อปี เป็นการต้องห้ามตาม ป.พ.พ. มาตรา 654 และ พ.ร.บ.ห้ามเรียกดอกเบี้ยเกินอัตรา ทำให้ข้อตกลงเรื่องดอกเบี้ยตกเป็นโมฆะทั้งหมด (มิใช่เพียงลดลงเหลือร้อยละ 15)",
+          "นอกจากนี้ เงินที่ลูกหนี้เคยจ่ายเป็นดอกเบี้ยเกินอัตราไปแล้ว ต้องนำไปหักออกจากยอดเงินต้นทั้งหมด เพราะถือว่าเป็นการชำระที่ฝ่าฝืนกฎหมาย เจ้าหนี้คงมีสิทธิเรียกคืนได้เฉพาะต้นเงินที่เหลืออยู่จริงเท่านั้น"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก Nitilaw & Winner และ PeesiriLaw",
+        sourceUrl: "https://www.peesirilaw.com/"
+      },
+      3: {
+        title: "คำพิพากษาศาลฎีกาที่ 3757/2564",
+        principle: "ประเด็น: ทวงหนี้แล้วต่อว่าประจานต่อหน้าบุคคลที่สาม มีความผิดฐานหมิ่นประมาท",
+        paragraphs: [
+          "คดีนี้จำเลยไปทวงหนี้โจทก์ที่บ้านแต่โจทก์หลบหน้า จำเลยจึงโกรธและพูดต่อว่าโจทก์ต่อหน้าบุคคลอื่นในทำนองว่าเป็นคนขี้โกง เป็นหนี้แล้วไม่ยอมจ่าย ศาลฎีกาวินิจฉัยว่า แม้โจทก์จะค้างชำระหนี้จริง แต่เจ้าหนี้ชอบที่จะใช้สิทธิตามขั้นตอนของกฎหมาย ไม่ใช่กล่าวประจานให้บุคคลที่สามเข้าใจในทางเสื่อมเสีย",
+          "การกระทำดังกล่าวจึงเป็นความผิดอาญาฐานหมิ่นประมาทตามประมวลกฎหมายอาญา และไม่อาจอ้างเหตุบันดาลโทสะได้ เช่นเดียวกับการโพสต์ประจานทางโซเชียลมีเดียที่อาจเข้าข่ายหมิ่นประมาทโดยการโฆษณา"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก Emskynet และ Chaladsue",
+        sourceUrl: "https://www.chaladsue.com/"
+      },
+      4: {
+        title: "คำพิพากษาศาลฎีกาที่ 3263/2562 และ 5789/2562",
+        principle: "ประเด็น: เจ้าหนี้บอกกล่าวผู้ค้ำประกันเกินกำหนด 60 วัน นับแต่วันผิดนัด",
+        paragraphs: [
+          "ตาม ป.พ.พ. มาตรา 686 ที่แก้ไขเพิ่มเติม เมื่อลูกหนี้ผิดนัด เจ้าหนี้ต้องมีหนังสือบอกกล่าวไปยังผู้ค้ำประกันภายใน 60 วันนับแต่วันที่ลูกหนี้ผิดนัด",
+          "ศาลฎีกาวินิจฉัยว่า หากเจ้าหนี้ส่งหนังสือบอกกล่าวล่าช้าเกินกำหนด 60 วัน ผู้ค้ำประกันจะหลุดพ้นจากความรับผิดในส่วนดอกเบี้ย ค่าสินไหมทดแทน และค่าภาระติดพันอันเป็นอุปกรณ์ที่เกิดขึ้นภายหลังพ้นกำหนด 60 วันนั้นไป แต่ยังคงต้องรับผิดในส่วนหนี้ประธาน (เงินต้น) ตามสัญญา"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก CloseLawyer และ Dr.Thawip",
+        sourceUrl: "https://www.drthawip.com/"
+      },
+      5: {
+        title: "คำพิพากษาศาลฎีกาที่ 2286/2538 และ 546/2512",
+        principle: "ประเด็น: มอบโฉนดที่ดินไว้เป็นประกันเงินกู้โดยไม่จดทะเบียนจำนอง",
+        paragraphs: [
+          "ศาลฎีกาวินิจฉัยว่า การนำโฉนดที่ดินมามอบให้เจ้าหนี้ยึดถือไว้เป็นประกันเงินกู้ แม้จะทำหนังสือมอบอำนาจไว้ด้วยก็ตาม แต่หากยังมิได้ดำเนินการทำเป็นหนังสือและจดทะเบียนต่อพนักงานเจ้าหน้าที่ตาม ป.พ.พ. มาตรา 714 สัญญาจำนองย่อมตกเป็นโมฆะ",
+          "ดังนั้น เจ้าหนี้จะอ้างสิทธิความเป็นผู้รับจำนองเพื่อฟ้องบังคับจำนองไม่ได้ แตกต่างจากการจำนำสังหาริมทรัพย์ที่สมบูรณ์เมื่อส่งมอบทรัพย์สินให้เจ้าหนี้ครอบครอง"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก ThaiLawWise และ Nitilaw & Winner",
+        sourceUrl: "https://www.nitilawandwinner.com/"
+      },
+      6: {
+        title: "คำพิพากษาศาลฎีกาที่ 6854/2553 และ 6568/2567",
+        principle: "ประเด็น: อายุความกู้ยืมเงิน 5 ปี (ผ่อนเป็นงวด) เทียบกับ 10 ปี (ไม่กำหนดงวดแน่นอน)",
+        paragraphs: [
+          "ตามแนวฎีกาที่ 6854/2553 หากสัญญากู้ยืมกำหนดให้ผ่อนชำระต้นเงินคืนเป็นงวดรายเดือนในจำนวนงวดที่แน่นอนชัดเจน ย่อมถือเป็นการผ่อนทุนคืนเป็นงวด ๆ มีอายุความ 5 ปี ตาม ป.พ.พ. มาตรา 193/33 (2)",
+          "ส่วนแนวฎีกาที่ 6568/2567 วางหลักเพิ่มเติมว่า หากเป็นสินเชื่อหมุนเวียนหรือบัตรกดเงินสดที่กำหนดให้ชำระขั้นต่ำโดยไม่กำหนดจำนวนงวดที่แน่นอน จะไม่เข้าลักษณะผ่อนทุนคืนเป็นงวด ๆ จึงกลับไปใช้อายุความทั่วไป 10 ปี ตามมาตรา 193/30"
+        ],
+        sourceText: "อ้างอิงแนวคำพิพากษาจาก Kobkiat และ OhmsLawTutor",
+        sourceUrl: "https://www.ohmslawtutor.com/"
+      }
+    };
+
+    let currentArticleId = null;
+
+    function openArticleModal(article) {
+      currentArticleId = article.id;
+      document.getElementById("modalCat").textContent = article.category;
+      document.getElementById("modalTitle").textContent = article.title;
+      document.getElementById("modalLaw").textContent = `อ้างอิงกฎหมาย: ${article.law}`;
+      const infoWrap = document.getElementById("modalInfographicWrap");
+      const infoImg = document.getElementById("modalInfographic");
+      const infoLink = document.getElementById("modalInfographicLink");
+      const infoSrc = `./assets/infographics/infographic-${article.id}.jpg`;
+      if (infoWrap && infoImg && infoLink) {
+        infoImg.src = infoSrc;
+        infoImg.alt = `Infographic: ${article.title}`;
+        infoLink.href = infoSrc;
+        infoWrap.classList.remove("hidden");
+      }
+      const dekaBtn = document.getElementById("openDekaBtn");
+      if (dekaBtn) dekaBtn.classList.toggle("hidden", !DEKA_CASES[article.id]);
+      document.getElementById("modalBody").innerHTML = article.details.map(p => `<p>${p}</p>`).join("");
+      document.getElementById("articleModal").classList.remove("hidden");
+    }
+
+    function openDekaModal(articleId) {
+      const d = DEKA_CASES[articleId];
+      if (!d) return;
+      document.getElementById("dekaCaseTitle").textContent = d.title;
+      document.getElementById("dekaPrinciple").textContent = d.principle;
+      document.getElementById("dekaBody").innerHTML = d.paragraphs.map(p => `<p>${p}</p>`).join("");
+      document.getElementById("dekaSource").innerHTML = `แหล่งข้อมูล: <a href="${d.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-[#0F766E] font-bold hover:underline">${d.sourceText} ↗</a>`;
+      document.getElementById("dekaModal").classList.remove("hidden");
+    }
+
+    function closeDekaModal() {
+      document.getElementById("dekaModal").classList.add("hidden");
+    }
+
+    function closeArticleModal() {
+      document.getElementById("articleModal").classList.add("hidden");
+    }
+
+    let mobilePdfZoom = 1;
+    let mobilePdfDoc = null;
+    let mobilePdfRenderToken = 0;
+
+    async function drawPdfPages() {
+      const wrap = document.getElementById("pdfPagesWrap");
+      const scrollBox = document.getElementById("pdfCanvasScroll");
+      const pageInfo = document.getElementById("pdfPageInfo");
+      const zoomLabel = document.getElementById("pdfZoomLabel");
+      if (!mobilePdfDoc || !wrap || !scrollBox) return;
+
+      const token = ++mobilePdfRenderToken;
+      const availableWidth = Math.max(240, scrollBox.clientWidth - 20);
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      wrap.innerHTML = "";
+      if (zoomLabel) zoomLabel.textContent = `${Math.round(mobilePdfZoom * 100)}%`;
+      if (pageInfo) pageInfo.textContent = `${mobilePdfDoc.numPages} หน้า • พอดีหน้าจอ A4`;
+
+      for (let num = 1; num <= mobilePdfDoc.numPages; num++) {
+        if (token !== mobilePdfRenderToken) return;
+        const page = await mobilePdfDoc.getPage(num);
+        const baseViewport = page.getViewport({ scale: 1 });
+        const fitScale = (availableWidth / baseViewport.width) * mobilePdfZoom;
+        const displayViewport = page.getViewport({ scale: fitScale });
+        const renderViewport = page.getViewport({ scale: fitScale * dpr });
+
+        const canvas = document.createElement("canvas");
+        canvas.width = Math.floor(renderViewport.width);
+        canvas.height = Math.floor(renderViewport.height);
+        canvas.style.width = `${Math.floor(displayViewport.width)}px`;
+        canvas.style.height = `${Math.floor(displayViewport.height)}px`;
+        canvas.style.maxWidth = mobilePdfZoom <= 1 ? "100%" : "none";
+        canvas.className = "bg-white rounded shadow-md block shrink-0";
+
+        wrap.appendChild(canvas);
+        const ctx = canvas.getContext("2d");
+        await page.render({ canvasContext: ctx, viewport: renderViewport }).promise;
+      }
+    }
+
+    async function renderPdfToCanvas(pdfUrl) {
+      mobilePdfZoom = 1;
+      mobilePdfDoc = null;
+      const pageInfo = document.getElementById("pdfPageInfo");
+      try {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        const loadingTask = window.pdfjsLib.getDocument(pdfUrl);
+        mobilePdfDoc = await loadingTask.promise;
+        await drawPdfPages();
+
+        const zOut = document.getElementById("pdfZoomOut");
+        const zIn = document.getElementById("pdfZoomIn");
+        if (zOut) zOut.onclick = () => {
+          mobilePdfZoom = Math.max(0.75, +(mobilePdfZoom - 0.25).toFixed(2));
+          drawPdfPages();
+        };
+        if (zIn) zIn.onclick = () => {
+          mobilePdfZoom = Math.min(2.25, +(mobilePdfZoom + 0.25).toFixed(2));
+          drawPdfPages();
+        };
+      } catch (err) {
+        if (pageInfo) pageInfo.textContent = "ไม่สามารถแสดงตัวอย่างในหน้าได้ — กดเปิดไฟล์เต็มหน้าจอ";
+      }
+    }
+
+    function renderContracts() {
+      const tabs = document.getElementById("contractTabs");
+      tabs.innerHTML = CONTRACTS.map(c => {
+        const active = c.id === state.contractId;
+        return `
+          <button
+            type="button"
+            data-contract="${c.id}"
+            class="text-btn-clean whitespace-nowrap shrink-0 text-[12.5px] sm:text-base ${active ? "is-active-text" : ""}"
+          >${c.label}</button>
+        `;
+      }).join("");
+
+      tabs.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.contractId = btn.dataset.contract;
+          renderContracts();
+        });
+      });
+
+      const current = CONTRACTS.find(c => c.id === state.contractId) || CONTRACTS[0];
+      const useMobilePdfJs = typeof window.pdfjsLib !== "undefined" && (
+        window.innerWidth < 1024 ||
+        /iPhone|iPad|iPod|Android/i.test(navigator.userAgent)
+      );
+
+      const container = document.getElementById("contractPaper");
+      if (useMobilePdfJs) {
+        container.innerHTML = `
+          <div class="space-y-3">
+            <div class="rounded-2xl overflow-hidden border border-[#E5DAC6] bg-[#323639] shadow-sm">
+              <div class="flex items-center justify-between gap-2 px-3 py-2 bg-[#323639] text-white text-xs sm:text-sm">
+                <span id="pdfPageInfo" class="font-semibold truncate">กำลังโหลดเอกสาร...</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <button type="button" id="pdfZoomOut" class="w-7 h-7 rounded-md bg-white/10 hover:bg-white/20 font-bold cursor-pointer">−</button>
+                  <span id="pdfZoomLabel" class="min-w-[42px] text-center tabular-nums">100%</span>
+                  <button type="button" id="pdfZoomIn" class="w-7 h-7 rounded-md bg-white/10 hover:bg-white/20 font-bold cursor-pointer">+</button>
+                </div>
+              </div>
+              <div id="pdfCanvasScroll" class="w-full overflow-x-auto overflow-y-auto bg-[#525659] p-2 sm:p-3 flex flex-col items-center gap-3">
+                <div id="pdfPagesWrap" class="w-full flex flex-col items-center gap-3"></div>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs sm:text-sm text-[#57534E]">
+              <span>ที่มาเอกสาร: <a href="${current.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-[#0F766E] font-bold hover:underline">${current.sourceLabel} ↗</a></span>
+              <a href="${current.pdf}" target="_blank" rel="noopener noreferrer" class="text-[#14532D] font-bold hover:underline">เปิดไฟล์เต็มหน้าจอ ↗</a>
+            </div>
+          </div>
+        `;
+        renderPdfToCanvas(current.pdf);
+      } else {
+        container.innerHTML = `
+          <div class="space-y-3">
+            <iframe
+              src="${current.pdf}#toolbar=1&navpanes=0&view=FitH"
+              title="เอกสารจริง ${current.label}"
+              class="w-full aspect-[210/297] max-h-[820px] rounded-2xl border border-[#E5DAC6] bg-white"
+            ></iframe>
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-xs sm:text-sm text-[#57534E]">
+              <span>ที่มาเอกสาร: <a href="${current.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-[#0F766E] font-bold hover:underline">${current.sourceLabel} ↗</a></span>
+              <a href="${current.pdf}" target="_blank" rel="noopener noreferrer" class="text-[#14532D] font-bold hover:underline">เปิดไฟล์เต็มหน้าจอ ↗</a>
+            </div>
+          </div>
+        `;
+      }
+
+      const dlBtn = document.getElementById("downloadPdfBtn");
+      if (dlBtn) {
+        dlBtn.href = current.pdf;
+        dlBtn.download = current.filename;
+      }
+      document.getElementById("contractTips").innerHTML = current.tips.map(t => `
+        <li class="flex items-start gap-2.5">
+          <span class="w-6 h-6 mt-0.5 rounded-full bg-[#ECFDF5] text-[#0F766E] border border-[#0D9488]/25 flex items-center justify-center font-bold text-sm shrink-0">✓</span>
+          <span class="leading-snug">${t}</span>
+        </li>
+      `).join("");
+    }
+
+    function renderChecklist() {
+      const grid = document.getElementById("checklistGrid");
+      grid.innerHTML = CHECKLIST_GROUPS.map(g => `
+        <div class="warm-card rounded-2xl p-4 sm:p-5 space-y-2.5">
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#14532D] leading-tight">${g.title}</h3>
+          <div class="space-y-1.5">
+            ${g.items.map(item => {
+              const checked = !!state.checked[item.id];
+              return `
+                <label class="checklist-item flex items-start gap-2.5 cursor-pointer px-2 py-1.5 rounded-xl hover:bg-[#FBF7F0] transition">
+                  <input type="checkbox" data-check-id="${item.id}" ${checked ? "checked" : ""} class="sr-only" />
+                  <span class="check-box w-5 h-5 mt-0.5 rounded-md border-2 border-[#0D9488]/45 bg-white flex items-center justify-center font-bold text-xs shrink-0 transition">✓</span>
+                  <div class="check-content">
+                    <span class="check-title text-sm sm:text-base text-[#292524] leading-snug block">${item.text}</span>
+                  </div>
+                </label>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      grid.querySelectorAll("input[type='checkbox']").forEach(cb => {
+        cb.addEventListener("change", () => {
+          state.checked[cb.dataset.checkId] = cb.checked;
+          saveChecked();
+          updateChecklistProgress();
+        });
+      });
+
+      updateChecklistProgress();
+    }
+
+    function updateChecklistProgress() {
+      const allIds = CHECKLIST_GROUPS.flatMap(g => g.items.map(i => i.id));
+      const done = allIds.filter(id => !!state.checked[id]).length;
+      const total = allIds.length;
+      const pct = Math.round((done / total) * 100);
+
+      document.getElementById("checklistPercent").textContent = `${pct}%`;
+      document.getElementById("checklistBar").style.width = `${pct}%`;
+
+      const status = document.getElementById("checklistStatus");
+      if (done === total) {
+        status.textContent = `ครบถ้วนแล้ว ${done} / ${total} ข้อ — พร้อมพิจารณาลงนาม`;
+        status.className = "text-xs sm:text-sm font-bold text-[#14532D]";
+      } else if (done >= Math.ceil(total / 2)) {
+        status.textContent = `ตรวจสอบแล้ว ${done} / ${total} ข้อ — ใกล้ครบแล้ว`;
+        status.className = "text-xs sm:text-sm font-bold text-[#0F766E]";
+      } else {
+        status.textContent = `ตรวจสอบแล้ว ${done} / ${total} ข้อ — ควรตรวจให้ครบก่อนเซ็น`;
+        status.className = "text-xs sm:text-sm font-bold text-[#92400E]";
+      }
+    }
+
+    function renderFaqs() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = q
+        ? FAQS.filter(f => f.q.toLowerCase().includes(q) || f.a.toLowerCase().includes(q))
+        : FAQS;
+
+      const list = document.getElementById("faqList");
+      if (filtered.length === 0) {
+        list.innerHTML = `<div class="warm-card rounded-3xl p-6 text-center text-sm sm:text-base text-[#57534E]">ไม่พบคำถามที่ตรงกับคำค้น "${state.search}"</div>`;
+        return;
+      }
+
+      list.innerHTML = filtered.map((f, idx) => {
+        const open = state.openFaq === idx;
+        return `
+          <div class="warm-card rounded-3xl overflow-hidden">
+            <button
+              type="button"
+              data-faq-idx="${idx}"
+              class="w-full px-6 py-4 flex items-center justify-between gap-4 text-left cursor-pointer hover:bg-[#FBF7F0]/70 transition"
+            >
+              <span class="text-base sm:text-lg font-bold text-[#14532D] leading-relaxed">${f.q}</span>
+              <span class="w-8 h-8 rounded-full bg-[#ECFDF5] text-[#0F766E] border border-[#0D9488]/25 flex items-center justify-center font-bold text-lg shrink-0">${open ? "−" : "+"}</span>
+            </button>
+            ${open ? `<div class="px-6 pb-5 pt-3 text-sm sm:text-base text-[#44403C] border-t border-[#E5DAC6] leading-relaxed">${f.a}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+
+      list.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.faqIdx);
+          state.openFaq = state.openFaq === idx ? -1 : idx;
+          renderFaqs();
+        });
+      });
+    }
+
+    // Event bindings
+    const searchInput = document.getElementById("globalSearch");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    searchInput.addEventListener("input", () => {
+      state.search = searchInput.value;
+      clearSearchBtn.classList.toggle("hidden", !state.search.trim());
+      renderArticles();
+      renderFaqs();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      state.search = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      renderArticles();
+      renderFaqs();
+    });
+
+    document.querySelectorAll(".quick-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        state.search = chip.dataset.quickSearch;
+        searchInput.value = state.search;
+        clearSearchBtn.classList.remove("hidden");
+        renderArticles();
+        renderFaqs();
+        document.getElementById("knowledge").scrollIntoView({ behavior: "smooth" });
+      });
+    });
+
+    // Font-size & Theme controls (fixed compact header buttons that never overflow)
+    const FONT_KEY = "thai_loan_guide_font_scale";
+    const THEME_KEY = "thai_loan_guide_theme_mode";
+    const FONT_SCALES = { sm: 0.92, md: 1, lg: 1.14 };
+
+    function applyFontScale(mode) {
+      const safe = FONT_SCALES[mode] ? mode : "md";
+      document.documentElement.style.setProperty("--content-scale", String(FONT_SCALES[safe]));
+      try { localStorage.setItem(FONT_KEY, safe); } catch {}
+      document.querySelectorAll(".font-ctl").forEach(btn => {
+        const active = btn.dataset.font === safe;
+        btn.classList.toggle("active-ctl", active);
+        btn.classList.toggle("bg-[#14532D]", active);
+        btn.classList.toggle("text-white", active);
+      });
+    }
+
+    const mediaDark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+    function applyThemeMode(mode) {
+      const safe = ["light", "dark", "system"].includes(mode) ? mode : "light";
+      const isDark = safe === "dark" || (safe === "system" && mediaDark && mediaDark.matches);
+      document.documentElement.classList.toggle("dark", !!isDark);
+      try { localStorage.setItem(THEME_KEY, safe); } catch {}
+      document.querySelectorAll(".theme-ctl").forEach(btn => {
+        const active = btn.dataset.themeMode === safe;
+        btn.classList.toggle("active-ctl", active);
+        btn.classList.toggle("bg-[#14532D]", active);
+        btn.classList.toggle("text-white", active);
+      });
+    }
+
+    document.querySelectorAll(".font-ctl").forEach(btn => {
+      btn.addEventListener("click", () => applyFontScale(btn.dataset.font));
+    });
+    document.querySelectorAll(".theme-ctl").forEach(btn => {
+      btn.addEventListener("click", () => applyThemeMode(btn.dataset.themeMode));
+    });
+    if (mediaDark && mediaDark.addEventListener) {
+      mediaDark.addEventListener("change", () => {
+        const saved = localStorage.getItem(THEME_KEY) || "light";
+        if (saved === "system") applyThemeMode("system");
+      });
+    }
+
+    let savedFont = "md";
+    let savedTheme = "light";
+    try {
+      savedFont = localStorage.getItem(FONT_KEY) || "md";
+      savedTheme = localStorage.getItem(THEME_KEY) || "light";
+    } catch {}
+    applyFontScale(savedFont);
+    applyThemeMode(savedTheme);
+
+    document.getElementById("printContractBtn").addEventListener("click", () => {
+      const current = CONTRACTS.find(c => c.id === state.contractId) || CONTRACTS[0];
+      const iframe = document.querySelector("#contractPaper iframe");
+      try {
+        if (iframe && iframe.contentWindow) {
+          iframe.contentWindow.focus();
+          iframe.contentWindow.print();
+          return;
+        }
+      } catch {}
+      window.open(current.pdf, "_blank", "noopener");
+    });
+
+    document.getElementById("resetChecklistBtn").addEventListener("click", () => {
+      state.checked = {};
+      saveChecked();
+      renderChecklist();
+      showToast("ล้างรายการเช็กลิสต์เรียบร้อยแล้ว");
+    });
+
+    document.getElementById("checkAllBtn").addEventListener("click", () => {
+      CHECKLIST_GROUPS.forEach(g => g.items.forEach(i => { state.checked[i.id] = true; }));
+      saveChecked();
+      renderChecklist();
+      showToast("ติ๊กตรวจสอบครบทุกข้อแล้ว");
+    });
+
+    document.getElementById("closeModalBtn").addEventListener("click", closeArticleModal);
+    document.getElementById("closeModalFooterBtn").addEventListener("click", closeArticleModal);
+    document.getElementById("openDekaBtn").addEventListener("click", () => {
+      if (currentArticleId) openDekaModal(currentArticleId);
+    });
+    document.getElementById("closeDekaBtn").addEventListener("click", closeDekaModal);
+    document.getElementById("closeDekaFooterBtn").addEventListener("click", closeDekaModal);
+    document.getElementById("dekaModal").addEventListener("click", (e) => {
+      if (e.target.id === "dekaModal") closeDekaModal();
+    });
+    document.getElementById("articleModal").addEventListener("click", (e) => {
+      if (e.target.id === "articleModal") closeArticleModal();
+    });
+
+    // Mobile menu
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Initial render
+    renderCategories();
+    renderArticles();
+    renderContracts();
+    renderChecklist();
+    renderFaqs();
+
+    // Subtle scroll animations, progress bar, scroll-spy, and smooth menu jump pulse
+    (function setupAnimations() {
+      const headerEl = document.querySelector("header");
+      const progressBar = document.getElementById("scrollProgressBar");
+      const backToTopBtn = document.getElementById("backToTopBtn");
+      const navLinks = Array.from(document.querySelectorAll(".nav-link"));
+      const sections = ["knowledge", "contracts", "checklist", "faq", "agencies"]
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+      // Mark sections for gentle scroll-reveal
+      sections.forEach(sec => sec.classList.add("reveal"));
+
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+            }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+
+        sections.forEach(sec => revealObserver.observe(sec));
+      } else {
+        sections.forEach(sec => sec.classList.add("is-visible"));
+      }
+
+      // Scroll spy + progress bar + back-to-top button + smart auto-hide sticky header (Atlas Navi inspired)
+      let lastScrollY = window.scrollY || 0;
+      function onScroll() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = Math.max(document.documentElement.scrollHeight - window.innerHeight, 1);
+        const pct = Math.min(100, Math.max(0, (scrollTop / docHeight) * 100));
+
+        if (progressBar) progressBar.style.width = `${pct}%`;
+        if (headerEl) {
+          headerEl.classList.toggle("is-scrolled", scrollTop > 12);
+          headerEl.classList.remove("is-hidden");
+        }
+        lastScrollY = scrollTop;
+        if (backToTopBtn) backToTopBtn.classList.toggle("show", scrollTop > 320);
+
+        let currentId = "";
+        for (const sec of sections) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= 160) currentId = sec.id;
+        }
+        navLinks.forEach(link => {
+          const isMatch = link.getAttribute("href") === `#${currentId}`;
+          link.classList.toggle("nav-link-active", isMatch);
+        });
+      }
+
+      // KPI Count-Up Animation on Scroll (Atlas Navi "IN NUMBERS" inspired)
+      const kpiBand = document.getElementById("lawNumbers");
+      let kpiAnimated = false;
+      function animateKpiNumbers() {
+        if (kpiAnimated || !kpiBand) return;
+        kpiAnimated = true;
+        kpiBand.classList.add("is-visible");
+        const nums = kpiBand.querySelectorAll(".kpi-num");
+        const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        nums.forEach(el => {
+          const target = Number(el.dataset.target || 0);
+          if (reduce) {
+            el.textContent = target.toLocaleString("th-TH");
+            return;
+          }
+          const duration = 950;
+          const start = performance.now();
+          function step(now) {
+            const t = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - t, 3);
+            el.textContent = Math.round(target * eased).toLocaleString("th-TH");
+            if (t < 1) requestAnimationFrame(step);
+            else el.textContent = target.toLocaleString("th-TH");
+          }
+          requestAnimationFrame(step);
+        });
+      }
+      if (kpiBand && "IntersectionObserver" in window) {
+        const kpiObserver = new IntersectionObserver((entries) => {
+          if (entries.some(e => e.isIntersecting)) {
+            animateKpiNumbers();
+            kpiObserver.disconnect();
+          }
+        }, { threshold: 0.25 });
+        kpiObserver.observe(kpiBand);
+      } else {
+        animateKpiNumbers();
+      }
+
+      // Staggered reveal on card groups
+      const staggerCards = document.querySelectorAll("#articlesGrid article, #checklistGrid > div, #agencies .logo-tile");
+      staggerCards.forEach((card, i) => {
+        card.classList.add("stagger-item");
+        card.style.transitionDelay = `${(i % 3) * 70}ms`;
+      });
+      if ("IntersectionObserver" in window) {
+        const cardObserver = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              e.target.classList.add("is-visible");
+              cardObserver.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        staggerCards.forEach(c => cardObserver.observe(c));
+      } else {
+        staggerCards.forEach(c => c.classList.add("is-visible"));
+      }
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+      onScroll();
+
+      // Smooth GPU-accelerated Parallax scroll animation for all backgrounds
+      const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduceMotion) {
+        const bgImages = [
+          ...Array.from(document.querySelectorAll(".hero-bg-img")).map(el => ({ el, host: el.parentElement, speed: 34 })),
+          ...Array.from(document.querySelectorAll(".knowledge-bg-img")).map(el => ({ el, host: el.parentElement, speed: 28 })),
+          ...Array.from(document.querySelectorAll(".section-banner img")).map(el => ({ el, host: el.parentElement, speed: 20 }))
+        ];
+
+        let ticking = false;
+        function updateParallax() {
+          const vh = window.innerHeight || 800;
+          const scrollY = window.scrollY || document.documentElement.scrollTop;
+
+          // Subtle drift on root body background gradient
+          document.body.style.backgroundPosition = `0px ${-(scrollY * 0.08).toFixed(1)}px`;
+
+          for (const item of bgImages) {
+            if (!item.host) continue;
+            if (window.innerWidth < 768 && item.el.classList.contains("hero-bg-img")) continue;
+            const rect = item.host.getBoundingClientRect();
+            if (rect.bottom < -120 || rect.top > vh + 120) continue;
+            const progress = ((rect.top + rect.height / 2) - vh / 2) / vh;
+            const shiftY = Math.max(-item.speed, Math.min(item.speed, progress * item.speed * -1.4));
+            const driftX = Math.max(-8, Math.min(8, progress * 6));
+            item.el.style.transform = `translate3d(${driftX.toFixed(1)}px, ${shiftY.toFixed(1)}px, 0) scale(1.14)`;
+          }
+
+          // Scroll-linked gradient shimmer across all main h2 headings (moves ONLY while scrolling)
+          document.querySelectorAll("main section h2").forEach(h => {
+            const rect = h.getBoundingClientRect();
+            if (rect.bottom < -60 || rect.top > vh + 60) return;
+            const pos = Math.max(0, Math.min(100, (1 - rect.top / vh) * 100));
+            h.style.backgroundPosition = `${pos.toFixed(1)}% 50%`;
+          });
+          ticking = false;
+        }
+
+        function requestParallax() {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(updateParallax);
+          }
+        }
+
+        window.addEventListener("scroll", requestParallax, { passive: true });
+        window.addEventListener("resize", requestParallax, { passive: true });
+        updateParallax();
+      }
+
+      // Gentle pop animation & smooth scroll when selecting top/mobile menu links
+      document.querySelectorAll('header a[href^="#"]').forEach(link => {
+        link.addEventListener("click", (e) => {
+          const href = link.getAttribute("href");
+          if (!href || href === "#") return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          target.classList.add("is-visible");
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+          target.classList.remove("menu-jump-active");
+          void target.offsetWidth;
+          target.classList.add("menu-jump-active");
+        });
+      });
+
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    })();
+
+    // Visitor counter (localStorage + active tab heartbeat)
+    (function setupVisitorStats() {
+      const STATS_KEY = "thai_loan_guide_visitor_stats_v1";
+      const ACTIVE_KEY = "thai_loan_guide_active_tabs_v1";
+      const TAB_ID = `tab_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+      const SESSION_MARK = "thai_loan_guide_session_counted";
+
+      function getDateKey(offsetDays = 0) {
+        const d = new Date();
+        d.setDate(d.getDate() + offsetDays);
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, "0");
+        const day = String(d.getDate()).padStart(2, "0");
+        return `${y}-${m}-${day}`;
+      }
+
+      const todayKey = getDateKey(0);
+      const yesterdayKey = getDateKey(-1);
+
+      let stats = { total: 0, byDate: {} };
+      try {
+        const raw = JSON.parse(localStorage.getItem(STATS_KEY) || "null");
+        if (raw && typeof raw.total === "number" && raw.byDate && typeof raw.byDate === "object") {
+          stats = raw;
+        }
+      } catch {}
+
+      try {
+        if (!sessionStorage.getItem(SESSION_MARK)) {
+          stats.total += 1;
+          stats.byDate[todayKey] = (stats.byDate[todayKey] || 0) + 1;
+          localStorage.setItem(STATS_KEY, JSON.stringify(stats));
+          sessionStorage.setItem(SESSION_MARK, "1");
+        }
+      } catch {
+        stats.total = Math.max(1, stats.total);
+      }
+
+      function updateOnlineCount() {
+        const now = Date.now();
+        let tabs = {};
+        try {
+          tabs = JSON.parse(localStorage.getItem(ACTIVE_KEY) || "{}");
+        } catch {}
+        tabs[TAB_ID] = now;
+        Object.keys(tabs).forEach(k => {
+          if (now - tabs[k] > 45000) delete tabs[k];
+        });
+        try {
+          localStorage.setItem(ACTIVE_KEY, JSON.stringify(tabs));
+        } catch {}
+        const onlineCount = Math.max(1, Object.keys(tabs).length);
+        const elOnline = document.getElementById("statOnline");
+        if (elOnline) elOnline.textContent = onlineCount.toLocaleString("th-TH");
+      }
+
+      function renderStats() {
+        const elYesterday = document.getElementById("statYesterday");
+        const elTotal = document.getElementById("statTotal");
+        if (elYesterday) elYesterday.textContent = Number(stats.byDate[yesterdayKey] || 0).toLocaleString("th-TH");
+        if (elTotal) elTotal.textContent = Number(stats.total || 0).toLocaleString("th-TH");
+        updateOnlineCount();
+      }
+
+      window.addEventListener("beforeunload", () => {
+        try {
+          const tabs = JSON.parse(localStorage.getItem(ACTIVE_KEY) || "{}");
+          delete tabs[TAB_ID];
+          localStorage.setItem(ACTIVE_KEY, JSON.stringify(tabs));
+        } catch {}
+      });
+
+      window.addEventListener("storage", (e) => {
+        if (e.key === ACTIVE_KEY) updateOnlineCount();
+      });
+
+      renderStats();
+      setInterval(updateOnlineCount, 15000);
+    })();
+
+    // Scroll-driven cinematic 240-frame sequence from Camera_descending_to_reveal_cour (assets/scroll-frames-v2/)
+    (function setupSeamlessFrameSequence() {
+      const video = document.getElementById("seamlessBgVideo");
+      if (video) video.style.display = "none";
+
+      const canvas = document.getElementById("seamlessBgCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+
+      const TOTAL_FRAMES = 240;
+      const frames = new Array(TOTAL_FRAMES);
+      const loaded = new Array(TOTAL_FRAMES).fill(false);
+
+      let width = 0;
+      let height = 0;
+      let dpr = Math.min(window.devicePixelRatio || 1, 2);
+      let targetFrame = 0;
+      let smoothFrame = 0;
+      let lastDrawnIdx = -1;
+
+      function frameUrl(index) {
+        const num = String(index + 1).padStart(3, "0");
+        return `./assets/scroll-frames-v2/frame-${num}.jpg`;
+      }
+
+      function resize() {
+        width = canvas.clientWidth || window.innerWidth;
+        height = canvas.clientHeight || window.innerHeight;
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.max(1, Math.floor(width * dpr));
+        canvas.height = Math.max(1, Math.floor(height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        lastDrawnIdx = -1;
+        drawNearestLoaded(Math.round(smoothFrame));
+      }
+
+      function drawCover(img) {
+        const imgRatio = img.naturalWidth / img.naturalHeight;
+        const canvasRatio = width / height;
+        let dw, dh, dx, dy;
+        if (canvasRatio > imgRatio) {
+          dw = width;
+          dh = width / imgRatio;
+          dx = 0;
+          dy = (height - dh) / 2;
+        } else {
+          dh = height;
+          dw = height * imgRatio;
+          dx = (width - dw) / 2;
+          dy = 0;
+        }
+        ctx.clearRect(0, 0, width, height);
+        ctx.drawImage(img, dx, dy, dw, dh);
+      }
+
+      function drawNearestLoaded(desiredIdx) {
+        const clamped = Math.max(0, Math.min(TOTAL_FRAMES - 1, desiredIdx));
+        let chosen = -1;
+        if (loaded[clamped]) {
+          chosen = clamped;
+        } else {
+          for (let offset = 1; offset < TOTAL_FRAMES; offset++) {
+            if (clamped - offset >= 0 && loaded[clamped - offset]) { chosen = clamped - offset; break; }
+            if (clamped + offset < TOTAL_FRAMES && loaded[clamped + offset]) { chosen = clamped + offset; break; }
+          }
+        }
+        if (chosen !== -1 && chosen !== lastDrawnIdx) {
+          drawCover(frames[chosen]);
+          lastDrawnIdx = chosen;
+        }
+      }
+
+      function preloadFrame(idx) {
+        if (frames[idx]) return;
+        const img = new Image();
+        img.decoding = "async";
+        img.onload = () => {
+          loaded[idx] = true;
+          if (lastDrawnIdx === -1 || Math.abs(idx - Math.round(smoothFrame)) <= 1) {
+            lastDrawnIdx = -1;
+            drawNearestLoaded(Math.round(smoothFrame));
+          }
+        };
+        img.src = frameUrl(idx);
+        frames[idx] = img;
+      }
+
+      function preloadRemainingInBatches() {
+        let next = 0;
+        const concurrency = 6;
+        function loadNext() {
+          if (next >= TOTAL_FRAMES) return;
+          const idx = next++;
+          if (loaded[idx]) {
+            loadNext();
+            return;
+          }
+          const img = frames[idx] || new Image();
+          img.decoding = "async";
+          img.onload = () => {
+            loaded[idx] = true;
+            if (lastDrawnIdx === -1) drawNearestLoaded(Math.round(smoothFrame));
+            loadNext();
+          };
+          img.onerror = () => loadNext();
+          if (!frames[idx]) {
+            img.src = frameUrl(idx);
+            frames[idx] = img;
+          } else if (img.complete && img.naturalWidth > 0) {
+            loaded[idx] = true;
+            loadNext();
+          }
+        }
+        for (let c = 0; c < concurrency; c++) loadNext();
+      }
+
+      function onScrollUpdate() {
+        const zone = document.getElementById("seamlessContentZone");
+        if (!zone) return;
+        const rect = zone.getBoundingClientRect();
+        const total = Math.max(rect.height - window.innerHeight, 1);
+        const progress = Math.max(0, Math.min(1, -rect.top / total));
+        targetFrame = progress * (TOTAL_FRAMES - 1);
+      }
+
+      function tick() {
+        smoothFrame += (targetFrame - smoothFrame) * 0.14;
+        if (Math.abs(targetFrame - smoothFrame) < 0.02) smoothFrame = targetFrame;
+        drawNearestLoaded(Math.round(smoothFrame));
+        requestAnimationFrame(tick);
+      }
+
+      window.addEventListener("resize", () => { resize(); onScrollUpdate(); }, { passive: true });
+      window.addEventListener("scroll", onScrollUpdate, { passive: true });
+
+      resize();
+      // Load first frame immediately, then key anchor frames, then all 96 smoothly
+      preloadFrame(0);
+      preloadFrame(Math.floor(TOTAL_FRAMES / 2));
+      preloadFrame(TOTAL_FRAMES - 1);
+      preloadRemainingInBatches();
+      onScrollUpdate();
+      tick();
+    })();
+  </script>
+</body>
+</html>
