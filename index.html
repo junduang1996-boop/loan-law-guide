@@ -1764,7 +1764,7 @@
     #dekaModal {
       height: 100vh;
       height: 100dvh;
-      padding-top: max(1rem, env(safe-area-inset-top));
+      padding-top: max(0.75rem, env(safe-area-inset-top));
       padding-bottom: max(1rem, env(safe-area-inset-bottom));
       overscroll-behavior: contain;
     }
@@ -1772,10 +1772,21 @@
     #dekaModal .modal-panel {
       display: flex !important;
       flex-direction: column !important;
-      max-height: 88vh;
-      max-height: calc(100dvh - max(2rem, env(safe-area-inset-top) + env(safe-area-inset-bottom) + 1rem));
+      max-height: 82vh;
+      max-height: calc(100svh - 2.5rem);
       overflow: hidden !important;
       padding: 0 !important;
+    }
+    @media (max-width: 639px) {
+      #articleModal,
+      #dekaModal {
+        padding-top: 0.75rem;
+        padding-bottom: calc(5.25rem + env(safe-area-inset-bottom));
+      }
+      #articleModal .modal-panel,
+      #dekaModal .modal-panel {
+        max-height: calc(100dvh - 6.25rem - env(safe-area-inset-bottom));
+      }
     }
     #articleModal .modal-scroll-body,
     #dekaModal .modal-scroll-body {
@@ -2199,9 +2210,9 @@
   <!-- Article Reader Modal (pinned header & footer so close button is always tappable on mobile) -->
   <div id="articleModal" class="no-print hidden fixed inset-0 z-50 flex items-center justify-center px-3 sm:px-4 bg-black/45 backdrop-blur-xs">
     <div class="modal-panel bg-[#FBF7F0] border border-[#E5DAC6] rounded-3xl max-w-2xl w-full shadow-2xl">
-      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 pt-4 sm:pt-5 pb-3 border-b border-[#E5DAC6]/70 shrink-0">
+      <div class="flex items-center justify-between gap-4 px-4 sm:px-7 pt-3.5 sm:pt-5 pb-2.5 border-b border-[#E5DAC6]/70 shrink-0">
         <span id="modalCat" class="inline-block text-[#0F766E] font-bold text-xs sm:text-sm"></span>
-        <button id="closeModalBtn" type="button" aria-label="ปิดหน้าต่าง" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+        <button id="closeModalBtn" type="button" aria-label="ปิดหน้าต่าง" class="w-9 h-9 rounded-full bg-white border-2 border-[#1B3258]/25 text-[#1B3258] font-bold text-2xl leading-none flex items-center justify-center cursor-pointer shadow-sm hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
       </div>
       <div class="modal-scroll-body px-5 sm:px-7 py-4 space-y-4">
         <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
@@ -2214,9 +2225,9 @@
         </div>
         <div id="modalBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
       </div>
-      <div class="px-5 sm:px-7 py-3.5 border-t border-[#E5DAC6] flex flex-wrap items-center justify-between gap-3 shrink-0">
-        <button id="openDekaBtn" type="button" class="text-btn-clean text-sm sm:text-base font-medium text-[#92400E] cursor-pointer">⚖️ อ่านคำพิพากษาฎีกา (แบบย่อ)</button>
-        <button id="closeModalFooterBtn" type="button" class="px-6 py-2 rounded-full bg-[#14532D] text-white font-normal text-sm sm:text-base cursor-pointer hover:bg-[#166534] transition" style="background-image: none !important; font-weight: 400 !important;">ปิดหน้าต่าง</button>
+      <div class="px-4 sm:px-7 py-3 border-t border-[#E5DAC6] flex flex-nowrap items-center justify-between gap-2 shrink-0">
+        <button id="openDekaBtn" type="button" class="text-btn-clean text-xs sm:text-base font-medium text-[#92400E] cursor-pointer whitespace-nowrap">⚖️ อ่านคำพิพากษาฎีกา (แบบย่อ)</button>
+        <button id="closeModalFooterBtn" type="button" class="px-4 sm:px-6 py-1.5 sm:py-2 rounded-full bg-[#14532D] text-white font-normal text-xs sm:text-base cursor-pointer hover:bg-[#166534] transition shrink-0 whitespace-nowrap" style="background-image: none !important; font-weight: 400 !important;">ปิดหน้าต่าง</button>
       </div>
     </div>
   </div>
@@ -2224,9 +2235,9 @@
   <!-- Solid Deka (Supreme Court Judgment) Summary Modal (pinned header & footer) -->
   <div id="dekaModal" class="no-print hidden fixed inset-0 z-[60] flex items-center justify-center px-3 sm:px-4 bg-black/55 backdrop-blur-xs">
     <div class="modal-panel rounded-3xl max-w-2xl w-full shadow-2xl">
-      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 pt-4 sm:pt-5 pb-3 border-b border-[#E5DAC6]/70 shrink-0">
+      <div class="flex items-center justify-between gap-4 px-4 sm:px-7 pt-3.5 sm:pt-5 pb-2.5 border-b border-[#E5DAC6]/70 shrink-0">
         <span class="inline-block text-[#92400E] font-bold text-xs sm:text-sm">⚖️ คำพิพากษาศาลฎีกา (ฉบับย่อ)</span>
-        <button id="closeDekaBtn" type="button" aria-label="ปิดหน้าต่างฎีกา" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+        <button id="closeDekaBtn" type="button" aria-label="ปิดหน้าต่างฎีกา" class="w-9 h-9 rounded-full bg-white border-2 border-[#1B3258]/25 text-[#1B3258] font-bold text-2xl leading-none flex items-center justify-center cursor-pointer shadow-sm hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
       </div>
       <div class="modal-scroll-body px-5 sm:px-7 py-4 space-y-4">
         <h3 id="dekaCaseTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
