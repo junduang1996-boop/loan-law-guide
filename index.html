@@ -1754,22 +1754,36 @@
       border-color: #DDD0B8 !important;
     }
 
-    /* Lock background page scrolling when any popup modal is open (Desktop + iOS/Android) */
+    /* Lock background page scrolling when any popup modal is open (Desktop + iOS/Android Safari) */
     html.modal-open,
     body.modal-open {
       overflow: hidden !important;
       overscroll-behavior: none !important;
-      touch-action: none;
     }
     #articleModal,
     #dekaModal {
+      height: 100vh;
+      height: 100dvh;
+      padding-top: max(1rem, env(safe-area-inset-top));
+      padding-bottom: max(1rem, env(safe-area-inset-bottom));
       overscroll-behavior: contain;
-      touch-action: none;
     }
     #articleModal .modal-panel,
     #dekaModal .modal-panel {
-      overscroll-behavior: contain;
+      display: flex !important;
+      flex-direction: column !important;
+      max-height: 88vh;
+      max-height: calc(100dvh - max(2rem, env(safe-area-inset-top) + env(safe-area-inset-bottom) + 1rem));
+      overflow: hidden !important;
+      padding: 0 !important;
+    }
+    #articleModal .modal-scroll-body,
+    #dekaModal .modal-scroll-body {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
       -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
       touch-action: pan-y;
     }
     html.dark #articleModal .modal-panel,
@@ -2182,41 +2196,45 @@
     </div>
   </footer>
 
-  <!-- Article Reader Modal -->
-  <div id="articleModal" class="no-print hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/45 backdrop-blur-xs">
-    <div class="modal-panel bg-[#FBF7F0] border border-[#E5DAC6] rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-4">
-      <div class="flex items-start justify-between gap-4">
+  <!-- Article Reader Modal (pinned header & footer so close button is always tappable on mobile) -->
+  <div id="articleModal" class="no-print hidden fixed inset-0 z-50 flex items-center justify-center px-3 sm:px-4 bg-black/45 backdrop-blur-xs">
+    <div class="modal-panel bg-[#FBF7F0] border border-[#E5DAC6] rounded-3xl max-w-2xl w-full shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 pt-4 sm:pt-5 pb-3 border-b border-[#E5DAC6]/70 shrink-0">
         <span id="modalCat" class="inline-block text-[#0F766E] font-bold text-xs sm:text-sm"></span>
-        <button id="closeModalBtn" type="button" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+        <button id="closeModalBtn" type="button" aria-label="ปิดหน้าต่าง" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
       </div>
-      <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
-      <div id="modalLaw" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
-      <div id="modalInfographicWrap" class="hidden space-y-1.5">
-        <a id="modalInfographicLink" href="#" target="_blank" rel="noopener noreferrer" class="block group">
-          <img id="modalInfographic" src="" alt="Infographic สรุปบทความ" class="w-full h-auto rounded-2xl border border-[#E5DAC6] shadow-sm bg-white transition group-hover:shadow-md" />
-        </a>
-        <div class="text-right text-xs text-[#57534E]">คลิกที่ภาพ Infographic เพื่อเปิดดูขนาดเต็ม ↗</div>
+      <div class="modal-scroll-body px-5 sm:px-7 py-4 space-y-4">
+        <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
+        <div id="modalLaw" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
+        <div id="modalInfographicWrap" class="hidden space-y-1.5">
+          <a id="modalInfographicLink" href="#" target="_blank" rel="noopener noreferrer" class="block group">
+            <img id="modalInfographic" src="" alt="Infographic สรุปบทความ" class="w-full h-auto rounded-2xl border border-[#E5DAC6] shadow-sm bg-white transition group-hover:shadow-md" />
+          </a>
+          <div class="text-right text-xs text-[#57534E]">คลิกที่ภาพ Infographic เพื่อเปิดดูขนาดเต็ม ↗</div>
+        </div>
+        <div id="modalBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
       </div>
-      <div id="modalBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
-      <div class="pt-3 border-t border-[#E5DAC6] flex flex-wrap items-center justify-between gap-3">
+      <div class="px-5 sm:px-7 py-3.5 border-t border-[#E5DAC6] flex flex-wrap items-center justify-between gap-3 shrink-0">
         <button id="openDekaBtn" type="button" class="text-btn-clean text-sm sm:text-base font-medium text-[#92400E] cursor-pointer">⚖️ อ่านคำพิพากษาฎีกา (แบบย่อ)</button>
         <button id="closeModalFooterBtn" type="button" class="px-6 py-2 rounded-full bg-[#14532D] text-white font-normal text-sm sm:text-base cursor-pointer hover:bg-[#166534] transition" style="background-image: none !important; font-weight: 400 !important;">ปิดหน้าต่าง</button>
       </div>
     </div>
   </div>
 
-  <!-- Solid Deka (Supreme Court Judgment) Summary Modal -->
-  <div id="dekaModal" class="no-print hidden fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/55 backdrop-blur-xs">
-    <div class="modal-panel rounded-3xl max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-4">
-      <div class="flex items-start justify-between gap-4">
+  <!-- Solid Deka (Supreme Court Judgment) Summary Modal (pinned header & footer) -->
+  <div id="dekaModal" class="no-print hidden fixed inset-0 z-[60] flex items-center justify-center px-3 sm:px-4 bg-black/55 backdrop-blur-xs">
+    <div class="modal-panel rounded-3xl max-w-2xl w-full shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 sm:px-7 pt-4 sm:pt-5 pb-3 border-b border-[#E5DAC6]/70 shrink-0">
         <span class="inline-block text-[#92400E] font-bold text-xs sm:text-sm">⚖️ คำพิพากษาศาลฎีกา (ฉบับย่อ)</span>
-        <button id="closeDekaBtn" type="button" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
+        <button id="closeDekaBtn" type="button" aria-label="ปิดหน้าต่างฎีกา" class="w-9 h-9 rounded-full bg-white border border-[#E5DAC6] text-[#1C1917] font-bold text-xl flex items-center justify-center cursor-pointer hover:bg-[#FEE2E2] hover:text-[#991B1B] transition shrink-0">×</button>
       </div>
-      <h3 id="dekaCaseTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
-      <div id="dekaPrinciple" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
-      <div id="dekaBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
-      <div id="dekaSource" class="text-xs sm:text-sm text-[#57534E] pt-2 border-t border-dashed border-[#E5DAC6]"></div>
-      <div class="pt-3 border-t border-[#E5DAC6] flex justify-end">
+      <div class="modal-scroll-body px-5 sm:px-7 py-4 space-y-4">
+        <h3 id="dekaCaseTitle" class="text-xl sm:text-2xl font-extrabold text-[#14532D]"></h3>
+        <div id="dekaPrinciple" class="text-sm sm:text-base font-medium text-[#92400E]"></div>
+        <div id="dekaBody" class="space-y-3 text-sm sm:text-base text-[#292524] leading-relaxed"></div>
+        <div id="dekaSource" class="text-xs sm:text-sm text-[#57534E] pt-2 border-t border-dashed border-[#E5DAC6]"></div>
+      </div>
+      <div class="px-5 sm:px-7 py-3.5 border-t border-[#E5DAC6] flex justify-end shrink-0">
         <button id="closeDekaFooterBtn" type="button" class="px-6 py-2 rounded-full bg-[#14532D] text-white font-bold text-sm sm:text-base cursor-pointer hover:bg-[#166534] transition">ปิดหน้าต่างฎีกา</button>
       </div>
     </div>
@@ -2643,10 +2661,10 @@
       const el = document.getElementById(id);
       if (!el) return;
       el.addEventListener("wheel", e => {
-        if (!e.target.closest(".modal-panel")) e.preventDefault();
+        if (!e.target.closest(".modal-scroll-body")) e.preventDefault();
       }, { passive: false });
       el.addEventListener("touchmove", e => {
-        if (!e.target.closest(".modal-panel")) e.preventDefault();
+        if (!e.target.closest(".modal-scroll-body")) e.preventDefault();
       }, { passive: false });
     });
 
@@ -2670,8 +2688,8 @@
       document.getElementById("modalBody").innerHTML = article.details.map(p => `<p>${p}</p>`).join("");
       const modal = document.getElementById("articleModal");
       modal.classList.remove("hidden");
-      const panel = modal.querySelector(".modal-panel");
-      if (panel) panel.scrollTop = 0;
+      const scrollBody = modal.querySelector(".modal-scroll-body");
+      if (scrollBody) scrollBody.scrollTop = 0;
       syncModalScrollLock();
     }
 
@@ -2684,8 +2702,8 @@
       document.getElementById("dekaSource").innerHTML = `แหล่งข้อมูล: <a href="${d.sourceUrl}" target="_blank" rel="noopener noreferrer" class="text-[#0F766E] font-bold hover:underline">${d.sourceText} ↗</a>`;
       const modal = document.getElementById("dekaModal");
       modal.classList.remove("hidden");
-      const panel = modal.querySelector(".modal-panel");
-      if (panel) panel.scrollTop = 0;
+      const scrollBody = modal.querySelector(".modal-scroll-body");
+      if (scrollBody) scrollBody.scrollTop = 0;
       syncModalScrollLock();
     }
 
